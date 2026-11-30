@@ -1197,3 +1197,8 @@ footer#contact{
 .vp-close{ position:absolute; top:16px; right:16px; z-index:2; min-height:44px; padding:0 18px; border-radius:999px; border:1px solid rgba(0,0,0,.08); background:rgba(255,255,255,.9); -webkit-backdrop-filter:blur(20px); backdrop-filter:blur(20px); color:#1D1D1F; font:600 14px/1 inherit; font-family:inherit; cursor:pointer; box-shadow:0 10px 24px -12px rgba(0,0,0,.35); }
 .vp-close[hidden]{ display:none; }
 .vp-close:focus-visible{ outline:2px solid #0066CC; outline-offset:2px; }
+/* Cards de princípios (sobre): respiro interno */
+.principle{ padding:24px 28px !important; }
+.principle h4{ margin:0 0 10px; line-height:1.35; }
+.principle p{ margin:0; line-height:1.6; }
+@media (max-width:560px){ .principle{ padding:20px 22px !important; } }
