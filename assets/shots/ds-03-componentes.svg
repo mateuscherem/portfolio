@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" width="1200" height="860"><rect width="1200" height="860" fill="#0C0C0C"/>
+<text x="56" y="64" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#ED7B22" letter-spacing="2">GER7 DESIGN SYSTEM · 03</text>
+<text x="56" y="106" font-family="Inter, Helvetica, Arial, sans-serif" font-size="34" font-weight="600" fill="#F1F1F1">Componentes</text>
+<text x="56" y="136" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#9A9A9A">Estados desenhados junto com o componente, não depois.</text>
+<line x1="56" y1="164" x2="1144" y2="164" stroke="#303030" stroke-width="1"/><text x="56" y="212" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#6E6E6E" letter-spacing="1.4">BOTÃO · ESTADOS</text><rect x="56" y="232" width="188" height="52" rx="6" fill="#ED7B22"/>
+<text x="150" y="264" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0A0A0A">Confirmar</text>
+<text x="56" y="306" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" fill="#6E6E6E">Padrão</text><rect x="272" y="232" width="188" height="52" rx="6" fill="#F9A05C"/>
+<text x="366" y="264" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0A0A0A">Confirmar</text>
+<text x="272" y="306" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" fill="#6E6E6E">Hover</text><rect x="488" y="232" width="188" height="52" rx="6" fill="#C4611A"/>
+<text x="582" y="264" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0A0A0A">Confirmar</text>
+<text x="488" y="306" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" fill="#6E6E6E">Pressionado</text><rect x="704" y="232" width="188" height="52" rx="6" fill="none" stroke="#303030" stroke-width="1.5"/>
+<text x="798" y="264" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#F1F1F1">Confirmar</text>
+<text x="704" y="306" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" fill="#6E6E6E">Secundário</text><rect x="920" y="232" width="188" height="52" rx="6" fill="#242424"/>
+<text x="1014" y="264" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5A5A5A">Confirmar</text>
+<text x="920" y="306" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" fill="#6E6E6E">Desabilitado</text><text x="56" y="368" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#6E6E6E" letter-spacing="1.4">LINHA DE LISTA</text><rect x="56" y="388" width="536" height="72" rx="8" fill="#181818" stroke="#303030"/>
+<rect x="76" y="404" width="40" height="40" rx="10" fill="#242424" stroke="#303030"/>
+<text x="132" y="420" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#F1F1F1">NFe Manager Pro</text>
+<text x="132" y="440" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#9A9A9A">Ger7 Fiscal Solutions · 45 MB</text>
+<rect x="500" y="406" width="72" height="36" rx="6" fill="#ED7B22"/>
+<text x="536" y="429" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0A0A0A">obter</text><rect x="56" y="472" width="536" height="72" rx="8" fill="#181818" stroke="#303030"/>
+<rect x="76" y="488" width="40" height="40" rx="10" fill="#242424" stroke="#303030"/>
+<text x="132" y="504" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#F1F1F1">Mesa Smart</text>
+<text x="132" y="524" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#9A9A9A">Ger7 Restaurant Tech · 62 MB</text>
+<rect x="500" y="490" width="72" height="36" rx="6" fill="#242424"/>
+<text x="536" y="513" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#9A9A9A">aberto</text><text x="640" y="368" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#6E6E6E" letter-spacing="1.4">FILTRO · CAMPO · INTERRUPTOR</text><rect x="640" y="388" width="112" height="38" rx="19" fill="#ED7B22" stroke="none" stroke-width="1.5"/>
+<text x="696" y="412" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0A0A0A">Todos</text><rect x="768" y="388" width="112" height="38" rx="19" fill="none" stroke="#303030" stroke-width="1.5"/>
+<text x="824" y="412" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9A9A9A">Instalados</text><rect x="896" y="388" width="112" height="38" rx="19" fill="none" stroke="#303030" stroke-width="1.5"/>
+<text x="952" y="412" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9A9A9A">Disponíveis</text><rect x="640" y="444" width="368" height="48" rx="8" fill="#181818" stroke="#303030"/>
+<circle cx="666" cy="468" r="7" fill="none" stroke="#9A9A9A" stroke-width="1.6"/><path d="M671 473 l6 6" stroke="#9A9A9A" stroke-width="1.6" stroke-linecap="round"/>
+<text x="690" y="474" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#6E6E6E">Pesquisar apps...</text>
+<rect x="1028" y="452" width="60" height="32" rx="16" fill="#ED7B22"/><circle cx="1072" cy="468" r="13" fill="#FFFFFF"/>
+<text x="640" y="524" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#6E6E6E">Chip de filtro · campo de busca · interruptor ligado</text><text x="56" y="596" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#6E6E6E" letter-spacing="1.4">ESPAÇAMENTO · BASE 4</text><rect x="56" y="616" width="8.8" height="34" rx="2" fill="#ED7B22" opacity="0.85"/>
+<text x="56" y="674" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#F1F1F1">4px</text><rect x="208" y="616" width="17.6" height="34" rx="2" fill="#ED7B22" opacity="0.85"/>
+<text x="208" y="674" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#F1F1F1">8px</text><rect x="360" y="616" width="26.400000000000002" height="34" rx="2" fill="#ED7B22" opacity="0.85"/>
+<text x="360" y="674" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#F1F1F1">12px</text><rect x="512" y="616" width="35.2" height="34" rx="2" fill="#ED7B22" opacity="0.85"/>
+<text x="512" y="674" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#F1F1F1">16px</text><rect x="664" y="616" width="52.800000000000004" height="34" rx="2" fill="#ED7B22" opacity="0.85"/>
+<text x="664" y="674" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#F1F1F1">24px</text><rect x="816" y="616" width="70.4" height="34" rx="2" fill="#ED7B22" opacity="0.85"/>
+<text x="816" y="674" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#F1F1F1">32px</text><rect x="968" y="616" width="105.60000000000001" height="34" rx="2" fill="#ED7B22" opacity="0.85"/>
+<text x="968" y="674" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#F1F1F1">48px</text><text x="56" y="734" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#6E6E6E" letter-spacing="1.4">RAIO</text>
+<text x="56" y="768" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#9A9A9A">6px controles · 8px superfícies · 10px ícones de app · 19px chips e interruptores</text></svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" width="1200" height="860"><rect width="1200" height="860" fill="#0C0C0C"/>
+<text x="56" y="64" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#ED7B22" letter-spacing="2">GER7 DESIGN SYSTEM · 04</text>
+<text x="56" y="106" font-family="Inter, Helvetica, Arial, sans-serif" font-size="34" font-weight="600" fill="#F1F1F1">Ícones</text>
+<text x="56" y="136" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#9A9A9A">Traço de 2px, grade de 24, cantos arredondados. Uma família só.</text>
+<line x1="56" y1="164" x2="1144" y2="164" stroke="#303030" stroke-width="1"/><rect x="76" y="204" width="128" height="128" rx="12" fill="#181818" stroke="#303030"/>
+<line x1="76" y1="268" x2="204" y2="268" stroke="#303030" stroke-width="1" opacity="0.6"/>
+<line x1="140" y1="204" x2="140" y2="332" stroke="#303030" stroke-width="1" opacity="0.6"/>
+<g transform="translate(140,268)"><circle cx="0" cy="0" r="13" fill="none" stroke="#F1F1F1" stroke-width="2"/><path d="M-5 -3 h10 M-5 3 h10 M0 -8 v16" stroke="#F1F1F1" stroke-width="2" stroke-linecap="round"/></g>
+<text x="140" y="360" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#9A9A9A">Pagamento</text><rect x="342" y="204" width="128" height="128" rx="12" fill="#181818" stroke="#303030"/>
+<line x1="342" y1="268" x2="470" y2="268" stroke="#303030" stroke-width="1" opacity="0.6"/>
+<line x1="406" y1="204" x2="406" y2="332" stroke="#303030" stroke-width="1" opacity="0.6"/>
+<g transform="translate(406,268)"><rect x="-12" y="-12" width="10" height="10" rx="2" fill="none" stroke="#F1F1F1" stroke-width="2"/><rect x="2" y="-12" width="10" height="10" rx="2" fill="none" stroke="#F1F1F1" stroke-width="2"/><rect x="-12" y="2" width="10" height="10" rx="2" fill="none" stroke="#F1F1F1" stroke-width="2"/><rect x="2" y="2" width="10" height="10" rx="2" fill="none" stroke="#F1F1F1" stroke-width="2"/></g>
+<text x="406" y="360" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#9A9A9A">Menu</text><rect x="608" y="204" width="128" height="128" rx="12" fill="#181818" stroke="#303030"/>
+<line x1="608" y1="268" x2="736" y2="268" stroke="#303030" stroke-width="1" opacity="0.6"/>
+<line x1="672" y1="204" x2="672" y2="332" stroke="#303030" stroke-width="1" opacity="0.6"/>
+<g transform="translate(672,268)"><rect x="-11" y="-4" width="22" height="12" rx="2" fill="none" stroke="#F1F1F1" stroke-width="2"/><path d="M-6 -4 v-8 h12 v8 M-6 8 v5 h12 v-5" fill="none" stroke="#F1F1F1" stroke-width="2" stroke-linejoin="round"/></g>
+<text x="672" y="360" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#9A9A9A">Reimpressão</text><rect x="874" y="204" width="128" height="128" rx="12" fill="#181818" stroke="#303030"/>
+<line x1="874" y1="268" x2="1002" y2="268" stroke="#303030" stroke-width="1" opacity="0.6"/>
+<line x1="938" y1="204" x2="938" y2="332" stroke="#303030" stroke-width="1" opacity="0.6"/>
+<g transform="translate(938,268)"><path d="M-12 -6 h24 M-12 6 h24" stroke="#F1F1F1" stroke-width="2" stroke-linecap="round"/><circle cx="-3" cy="-6" r="4" fill="#0#F1F1F10#F1F1F10#F1F1F1" stroke="#F1F1F1" stroke-width="2"/><circle cx="5" cy="6" r="4" fill="#0#F1F1F10#F1F1F10#F1F1F1" stroke="#F1F1F1" stroke-width="2"/></g>
+<text x="938" y="360" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#9A9A9A">Ajustes</text><rect x="76" y="384" width="128" height="128" rx="12" fill="#181818" stroke="#303030"/>
+<line x1="76" y1="448" x2="204" y2="448" stroke="#303030" stroke-width="1" opacity="0.6"/>
+<line x1="140" y1="384" x2="140" y2="512" stroke="#303030" stroke-width="1" opacity="0.6"/>
+<g transform="translate(140,448)"><path d="M11 0 a11 11 0 1 1 -3.5 -8" fill="none" stroke="#F1F1F1" stroke-width="2" stroke-linecap="round"/><path d="M11 -11 v7 h-7" fill="none" stroke="#F1F1F1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="140" y="540" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#9A9A9A">Atualizar</text><rect x="342" y="384" width="128" height="128" rx="12" fill="#181818" stroke="#303030"/>
+<line x1="342" y1="448" x2="470" y2="448" stroke="#303030" stroke-width="1" opacity="0.6"/>
+<line x1="406" y1="384" x2="406" y2="512" stroke="#303030" stroke-width="1" opacity="0.6"/>
+<g transform="translate(406,448)"><path d="M0 -11 v16 M-6 -1 l6 6 6 -6" fill="none" stroke="#F1F1F1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M-11 11 h22" stroke="#F1F1F1" stroke-width="2" stroke-linecap="round"/></g>
+<text x="406" y="540" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#9A9A9A">Baixar</text><rect x="608" y="384" width="128" height="128" rx="12" fill="#181818" stroke="#303030"/>
+<line x1="608" y1="448" x2="736" y2="448" stroke="#303030" stroke-width="1" opacity="0.6"/>
+<line x1="672" y1="384" x2="672" y2="512" stroke="#303030" stroke-width="1" opacity="0.6"/>
+<g transform="translate(672,448)"><circle cx="-2" cy="-2" r="9" fill="none" stroke="#F1F1F1" stroke-width="2"/><path d="M5 5 l7 7" stroke="#F1F1F1" stroke-width="2" stroke-linecap="round"/></g>
+<text x="672" y="540" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#9A9A9A">Buscar</text><rect x="874" y="384" width="128" height="128" rx="12" fill="#181818" stroke="#303030"/>
+<line x1="874" y1="448" x2="1002" y2="448" stroke="#303030" stroke-width="1" opacity="0.6"/>
+<line x1="938" y1="384" x2="938" y2="512" stroke="#303030" stroke-width="1" opacity="0.6"/>
+<g transform="translate(938,448)"><rect x="-9" y="-2" width="18" height="13" rx="2" fill="none" stroke="#F1F1F1" stroke-width="2"/><path d="M-5 -2 v-5 a5 5 0 0 1 10 0 v5" fill="none" stroke="#F1F1F1" stroke-width="2"/></g>
+<text x="938" y="540" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#9A9A9A">Técnico</text><line x1="56" y1="742" x2="1144" y2="742" stroke="#303030"/>
+<text x="56" y="780" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#F1F1F1">Ícone nunca aparece sozinho numa ação primária.</text>
+<text x="56" y="808" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#9A9A9A">No terminal o operador é sazonal e treinado às pressas: todo ícone de ação carrega rótulo em texto.</text></svg>
