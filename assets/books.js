@@ -116,6 +116,62 @@ const library = [
     ]
   },
   {
+    "id": "figma-make",
+    "cover": "<svg viewBox=\"0 0 400 240\" preserveAspectRatio=\"xMidYMid slice\" aria-hidden=\"true\" focusable=\"false\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" opacity=\"0.35\"><rect x=\"34\" y=\"52\" width=\"120\" height=\"136\" rx=\"10\"/></g><g fill=\"currentColor\" opacity=\"0.5\"><rect x=\"50\" y=\"72\" width=\"64\" height=\"6\" rx=\"3\"/><rect x=\"50\" y=\"90\" width=\"88\" height=\"6\" rx=\"3\" opacity=\"0.7\"/><rect x=\"50\" y=\"108\" width=\"72\" height=\"6\" rx=\"3\" opacity=\"0.5\"/><rect x=\"50\" y=\"126\" width=\"84\" height=\"6\" rx=\"3\" opacity=\"0.35\"/><rect x=\"50\" y=\"144\" width=\"56\" height=\"6\" rx=\"3\" opacity=\"0.22\"/></g><path d=\"M170 120 h34 M196 112 l8 8 -8 8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"222\" y=\"44\" width=\"148\" height=\"152\" rx=\"12\" opacity=\"0.85\"/></g><rect x=\"222\" y=\"44\" width=\"34\" height=\"152\" rx=\"12\" fill=\"currentColor\" opacity=\"0.18\"/><g fill=\"currentColor\"><rect x=\"268\" y=\"60\" width=\"70\" height=\"8\" rx=\"4\"/><rect x=\"268\" y=\"80\" width=\"88\" height=\"34\" rx=\"6\" opacity=\"0.28\"/><rect x=\"268\" y=\"124\" width=\"88\" height=\"34\" rx=\"6\" opacity=\"0.18\"/><rect x=\"314\" y=\"170\" width=\"42\" height=\"14\" rx=\"7\"/></g></svg>",
+    "level": "Intermediário",
+    "levelKey": "levelIntermediate",
+    "title": "Protótipo com IA que respeita o design system",
+    "blurb": "Como preparar o Figma Make para gerar protótipos que usam os seus tokens e componentes, e como pedir uma tarefa grande sem perder o controle.",
+    "minutes": 6,
+    "chapters": [
+      {
+        "title": "Por que o protótipo sai genérico",
+        "body": [
+          "Quem abre o Figma Make pela primeira vez e pede uma tela costuma receber algo bonito e errado: cores parecidas com as da marca, mas não as mesmas, botões que lembram os do produto, espaçamentos inventados. A ferramenta não está falhando. Ela preenche com padrões genéricos tudo o que você não disse.",
+          "Importar a biblioteca ajuda menos do que parece. O que chega ao Make é um subconjunto das variáveis, convertido em CSS, muitas vezes com nomes diferentes dos do Figma. Os estados de hover, foco e desabilitado ficam de fora, e os componentes não vêm: só os estilos. O resto, a IA deduz.",
+          "A saída é tratar o Make como uma pessoa nova no time que é muito rápida e não conhece nenhuma regra da casa. Você não corrige essa pessoa tela por tela. Você entrega um bom onboarding antes da primeira tarefa. No Make, esse onboarding é uma pasta de guidelines."
+        ]
+      },
+      {
+        "title": "A pasta de guidelines",
+        "body": [
+          "Funciona melhor dividir em três partes. Fundamentos: tokens, cores, tipografia, espaçamento e forma. Componentes: um arquivo por componente da biblioteca. Composição: como montar uma página, como escrever o texto de um botão e quais são as regras do protótipo.",
+          "Por cima de tudo, um arquivo principal curto. Ele diz o que é o produto, qual biblioteca seguir e qual é a fonte da verdade: o board de design. Depois separa o que é leitura obrigatória antes de escrever qualquer código do que é leitura sob demanda, por exemplo ler o arquivo de cores antes de usar uma cor. Isso economiza contexto e deixa claro onde procurar.",
+          "As regras críticas ficam nesse arquivo, escritas como proibições curtas. Nunca escrever cor em hex solta no código, só variáveis. Nunca usar px em tamanho de fonte, só rem. Nunca recriar à mão algo que já existe como componente. Nunca trazer biblioteca de UI externa. Um único botão principal por área visível. Ação é botão, navegação é link.",
+          "Documente também as manias da sua biblioteca. Se um tamanho chamado giant é menor que o large, ou se o espaçamento xs vale 32px, escreva isso com todas as letras. A IA lê os nomes ao pé da letra, e é exatamente aí que ela erra."
+        ]
+      },
+      {
+        "title": "Um componente por arquivo",
+        "body": [
+          "Cada componente ganha um arquivo com o mesmo esqueleto: o nome exato na biblioteca, os apelidos que o time usa, quando usar, quando não usar e qual outro usar no lugar, as propriedades com os mesmos nomes da lib, as medidas em tokens e todos os estados.",
+          "Manter os nomes das propriedades iguais aos do Figma é o que faz design e código conversarem. Se no Figma o botão tem hierarchy e emphasis, no protótipo ele também tem. Quem abre o código reconhece o componente, e quem revisa no Figma sabe o que foi usado.",
+          "A parte mais útil de cada arquivo é a regra de decisão. Para o botão, por exemplo: é a ação principal da área? Se não, é destrutiva? Se não, é uma alternativa à principal? Uma árvore curta como essa evita os dois erros mais comuns: dois botões de destaque lado a lado e uma ação perigosa com cara de ação comum.",
+          "Termine sempre com um exemplo certo e um errado. A IA aprende mais com um contraste concreto do que com um parágrafo de explicação."
+        ]
+      },
+      {
+        "title": "Regras do protótipo",
+        "body": [
+          "O protótipo é um rascunho funcional, não o produto. Se o pedido contradiz o board, a instrução é perguntar antes de implementar. E não adicionar telas, campos ou filtros que ninguém pediu. Esse é o desvio mais comum de qualquer IA generativa.",
+          "Dados fictícios, mas realistas para o domínio: nomes plausíveis, documentos em formato válido, valores em reais e datas no formato brasileiro. Nada de Lorem ipsum ou Teste 1. Um protótipo com dados falsos demais tira a atenção da reunião e esconde problemas de layout que só aparecem com texto de verdade.",
+          "Estados obrigatórios em toda tela que carrega dados: carregando, vazio, erro, sem acesso e sucesso. Sem essa regra, o protótipo mostra só o caminho feliz, e a conversa com o time de desenvolvimento começa sem metade das telas.",
+          "Um detalhe que faz diferença em apresentação: tudo em rem e um controle de zoom discreto no canto da tela. O protótipo vai ser mostrado em monitores diferentes, e com rem o zoom escala tudo junto, sem quebrar o layout."
+        ]
+      },
+      {
+        "title": "Tarefa grande com plan mode",
+        "body": [
+          "Para um fluxo inteiro, ative o plan mode antes de pedir. O Make primeiro escreve um plano, e só constrói depois que você aprova. É a diferença entre revisar uma lista de telas e revisar quarenta arquivos de código.",
+          "Escreva o pedido em quatro blocos. Contexto: qual produto, qual perfil de usuário, quais telas do board são referência. Escopo: as telas do fluxo e o que fica fora desta rodada. Restrições: siga as guidelines, só um perfil, sem telas de permissão. Resultado: a lista do que precisa funcionar para você considerar pronto.",
+          "Biblioteca, tokens, fonte e textos de botão não entram no prompt. Eles já estão nas guidelines, e repetir só abre espaço para contradição. O prompt fala da tarefa. As guidelines falam da casa.",
+          "Antes de clicar em construir, confira no plano se as telas e rotas estão listadas, se os componentes citados são os da sua biblioteca, se os estados estão previstos e se nada saiu do escopo. Corrigir o plano custa uma frase. Corrigir o código custa uma tarde.",
+          "Por último, lembre o limite: mudar as guidelines ou o CSS de um arquivo Make muda só aquele arquivo. Quando a biblioteca for atualizada, os arquivos antigos não acompanham. Guarde a pasta de guidelines num lugar só e copie a versão mais recente a cada projeto novo. O kit no fim desta página é um bom ponto de partida."
+        ]
+      }
+    ]
+  },
+  {
     id: "influencia",
     cover: `<svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor"><circle cx="288" cy="120" r="30" stroke-width="1.5" opacity="0.8"/><circle cx="288" cy="120" r="56" stroke-width="1.4" opacity="0.45"/><circle cx="288" cy="120" r="82" stroke-width="1.3" opacity="0.26"/><circle cx="288" cy="120" r="108" stroke-width="1.2" opacity="0.14"/></g><circle cx="288" cy="120" r="9" fill="currentColor"/><g fill="currentColor" opacity="0.5"><circle cx="52" cy="70" r="5"/><circle cx="52" cy="120" r="5"/><circle cx="52" cy="170" r="5"/><circle cx="130" cy="96" r="5"/><circle cx="130" cy="146" r="5"/></g><g stroke="currentColor" stroke-width="1.3" opacity="0.35" fill="none"><path d="M52 70 130 96 206 120"/><path d="M52 120 130 96"/><path d="M52 120 130 146"/><path d="M52 170 130 146 206 120"/></g><circle cx="206" cy="120" r="6" fill="currentColor" opacity="0.8"/></svg>`,
     level: "Avançado", levelKey: "levelAdvanced",

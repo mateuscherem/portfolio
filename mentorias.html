@@ -11,8 +11,8 @@
 <meta property="og:locale" content="pt_BR" />
 <meta property="og:title" content="Mentorias, Mateus Cherem" />
 <meta property="og:description" content="E-books curtos sobre design de produto, do básico ao avançado. Leia na tela ou ouça em áudio." />
-<meta property="og:url" content="https://mateuscherem.github.io/mentorias.html" />
-<meta property="og:image" content="https://mateuscherem.github.io/assets/og.png" />
+<meta property="og:url" content="https://mateuscherem.github.io/portfolio/mentorias.html" />
+<meta property="og:image" content="https://mateuscherem.github.io/portfolio/assets/og.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
@@ -31,7 +31,7 @@
     if(localStorage.getItem("mc_portfolio_textsize")==="1") d.style.setProperty("--font-scale","1.25");
     var t=localStorage.getItem("mc_portfolio_theme");
     if(t){ d.classList.add("theme-user-set"); if(t==="light") d.classList.add("light"); }
-    else if(window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches){ d.classList.add("light"); }
+    else { d.classList.add("light"); }
     d.style.colorScheme = d.classList.contains("light") ? "light" : "dark";
     var l=localStorage.getItem("mc_portfolio_lang");
     if(l==="en") d.lang="en-US"; else if(l==="es") d.lang="es-ES";
@@ -51,7 +51,7 @@
   <div class="statusbar-inner">
     <div class="status-left">
       <span class="status-dot" aria-hidden="true"></span>
-      <span class="status-text mono" data-i18n="wordmark">Mateus Cherem, Senior Product Designer</span>
+      <a class="status-text mono" href="index.html" data-i18n="wordmark">Mateus Cherem, Senior Product Designer</a>
     </div>
     <div class="status-right">
       <nav class="status-nav mono" id="main-nav" aria-label="Navegação principal">
@@ -62,34 +62,37 @@
         <a href="#contact" data-i18n="navContact">contato</a>
       </nav>
 
-      <div class="a11y-toolbar" role="group" id="a11y-toolbar" aria-label="Ferramentas de acessibilidade">
-        <button type="button" id="contrast-btn" class="a11y-btn" aria-pressed="false" aria-label="Ativar alto contraste" title="Alto contraste">
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor" stroke="none"/></svg>
-        </button>
-        <button type="button" id="theme-switch" class="theme-switch" role="switch" aria-checked="false" aria-label="Modo claro" title="Modo claro">
+      <div class="settings">
+        <button type="button" class="a11y-btn settings-btn" id="settings-btn" aria-expanded="false" aria-controls="settings-panel" aria-label="Personalizar" data-i18n-aria="spTitle" data-i18n-title="spTitle" title="Personalizar"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+        <div class="settings-panel" id="settings-panel" role="group" aria-labelledby="sp-title" hidden>
+          <p class="sp-title mono" id="sp-title" data-i18n="spTitle">Personalizar</p>
+          <div class="sp-row"><span data-i18n="spTheme">Tema</span><button type="button" id="theme-switch" class="theme-switch" role="switch" aria-checked="false" aria-label="Modo claro" title="Modo claro">
           <span class="track" aria-hidden="true">
             <svg class="tw-moon" viewBox="0 0 24 24" focusable="false"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
             <svg class="tw-sun" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4.4"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"/></svg>
             <span class="thumb"></span>
           </span>
-        </button>
-        <button type="button" id="textsize-btn" class="a11y-btn" aria-pressed="false" aria-label="Aumentar o tamanho do texto" title="Tamanho do texto">
+        </button></div>
+          <div class="sp-row"><span data-i18n="spContrast">Alto contraste</span><button type="button" id="contrast-btn" class="a11y-btn" aria-pressed="false" aria-label="Ativar alto contraste" title="Alto contraste">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor" stroke="none"/></svg>
+        </button></div>
+          <div class="sp-row"><span data-i18n="spText">Texto maior</span><button type="button" id="textsize-btn" class="a11y-btn" aria-pressed="false" aria-label="Aumentar o tamanho do texto" title="Tamanho do texto">
           <span class="glyph" aria-hidden="true">A+</span>
-        </button>
-        <div class="narrate-group">
+        </button></div>
+          <div class="sp-row"><span data-i18n="spListen">Ouvir página</span><div class="narrate-group">
           <button type="button" id="narrate-btn" class="a11y-btn" aria-pressed="false" aria-label="Ouvir o conteúdo da página" title="Ouvir página">
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
           </button>
           <button type="button" id="narrate-stop-btn" class="a11y-btn" hidden aria-label="Parar narração" title="Parar narração">
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="6" width="12" height="12" rx="1.5"/></svg>
           </button>
-        </div>
-      </div>
-
-      <div class="lang-switch" role="group" aria-label="Seletor de idioma">
+        </div></div>
+          <div class="sp-row sp-lang"><span data-i18n="spLang">Idioma</span><div class="lang-switch" role="group" aria-label="Seletor de idioma">
         <button type="button" class="lang-btn" data-lang="pt" aria-pressed="true" aria-label="Mudar para Português"><span aria-hidden="true">🇧🇷</span> PT</button>
         <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" aria-label="Switch to English"><span aria-hidden="true">🇺🇸</span> EN</button>
         <button type="button" class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Cambiar a Español"><span aria-hidden="true">🇪🇸</span> ES</button>
+      </div></div>
+        </div>
       </div>
 
       <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menu de navegação">
@@ -122,6 +125,15 @@
     </div>
 
     <div class="books reveal" id="books-grid"></div>
+
+    <aside class="kit reveal" aria-labelledby="kit-title">
+      <div>
+        <p class="kit-tag mono" data-i18n="kitTag">Material de apoio</p>
+        <h2 id="kit-title" data-i18n="kitTitle">Kit de guidelines para o Figma Make</h2>
+        <p data-i18n="kitText">A pasta que acompanha o e-book de protótipo com IA: arquivo principal, fundamentos, modelo de componente, regras do protótipo e um prompt de exemplo para o plan mode. É só preencher com o seu design system.</p>
+      </div>
+      <a class="kit-btn" href="assets/docs/kit-guidelines-figma-make.zip" download data-i18n="kitBtn">Baixar kit (.zip)</a>
+    </aside>
   </section>
 
 </main>
@@ -131,9 +143,6 @@
   <footer id="contact">
     <div class="footer-top reveal">
       <div class="footer-intro">
-        <figure class="footer-photo">
-          <img src="assets/shots/mateus.webp" alt="" data-i18n-alt="photoAlt" width="600" height="600" loading="lazy">
-        </figure>
         <h2 data-i18n="footerHeading">Contato</h2>
       </div>
       <div class="footer-links mono">

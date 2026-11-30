@@ -16,6 +16,7 @@
     <style>
       #vp-back{ position:fixed; z-index:100; top:16px; left:16px; display:inline-flex; align-items:center; gap:6px; padding:11px 18px; border-radius:999px; background:rgba(255,255,255,.8); backdrop-filter:blur(20px) saturate(180%); -webkit-backdrop-filter:blur(20px) saturate(180%); border:1px solid rgba(0,0,0,.08); box-shadow:0 10px 24px -12px rgba(0,0,0,.35); color:#1d1d1f; font:600 14px/1.2 -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",sans-serif; text-decoration:none; }
       .vp-standalone .device-stage{ padding-top:72px; }
+      #vp-back[hidden]{ display:none; }
       #vp-back:hover{ background:#fff; }
       #vp-back:focus-visible{ outline:2px solid #0066cc; outline-offset:2px; }
     </style>
@@ -23,6 +24,7 @@
       /* Só aparece quando o protótipo abre sozinho (tela cheia), não dentro do case. */
       var show = function(){ document.getElementById("vp-back").hidden = false; document.documentElement.classList.add("vp-standalone"); };
       try { if (window.top === window.self) show(); } catch (e) { show(); }
+      try { var a = document.getElementById("vp-back"); a.href = new URL("../../voice-to-pay.html", location.href).href; a.target = "_top"; } catch (e) {}
     </script>
   </body>
 </html>

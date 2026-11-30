@@ -1299,6 +1299,15 @@ Object.assign(translations.es, {"nStat2": "380 mil", "nStat2L": "terminales Sipa
 Object.assign(translations.pt, {"nStat2": "+40%", "nStat2L": "crescimento estimado da base Sipag desde 2022, até 380 mil maquininhas em 2024"});
 Object.assign(translations.en, {"nStat2": "+40%", "nStat2L": "estimated growth of the Sipag base since 2022, reaching 380k terminals in 2024"});
 Object.assign(translations.es, {"nStat2": "+40%", "nStat2L": "crecimiento estimado de la base Sipag desde 2022, hasta 380 mil terminales en 2024"});
+Object.assign(translations.pt, {"spTitle": "Personalizar", "spTheme": "Tema", "spContrast": "Alto contraste", "spText": "Texto maior", "spListen": "Ouvir página", "spLang": "Idioma"});
+Object.assign(translations.en, {"spTitle": "Customise", "spTheme": "Theme", "spContrast": "High contrast", "spText": "Larger text", "spListen": "Listen to page", "spLang": "Language"});
+Object.assign(translations.es, {"spTitle": "Personalizar", "spTheme": "Tema", "spContrast": "Alto contraste", "spText": "Texto más grande", "spListen": "Escuchar página", "spLang": "Idioma"});
+Object.assign(translations.pt, {"kitTag": "Material de apoio", "kitTitle": "Kit de guidelines para o Figma Make", "kitText": "A pasta que acompanha o e-book de protótipo com IA: arquivo principal, fundamentos, modelo de componente, regras do protótipo e um prompt de exemplo para o plan mode. É só preencher com o seu design system.", "kitBtn": "Baixar kit (.zip)"});
+Object.assign(translations.en, {"kitTag": "Companion material", "kitTitle": "Guidelines kit for Figma Make", "kitText": "The folder that goes with the AI prototyping e-book: main file, foundations, component template, prototype rules and a sample plan mode prompt. Just fill it in with your design system. Files are in Portuguese.", "kitBtn": "Download kit (.zip)"});
+Object.assign(translations.es, {"kitTag": "Material de apoyo", "kitTitle": "Kit de guidelines para Figma Make", "kitText": "La carpeta que acompaña el e-book de prototipos con IA: archivo principal, fundamentos, plantilla de componente, reglas del prototipo y un prompt de ejemplo para el plan mode. Solo hay que completarla con tu design system. Los archivos están en portugués.", "kitBtn": "Descargar kit (.zip)"});
+Object.assign(translations.pt, {"vpClose": "× Sair da tela cheia"});
+Object.assign(translations.en, {"vpClose": "× Exit full screen"});
+Object.assign(translations.es, {"vpClose": "× Salir de pantalla completa"});
 const STORAGE_KEY   = "mc_portfolio_lang";
 const CONTRAST_KEY  = "mc_portfolio_contrast";
 const TEXTSIZE_KEY  = "mc_portfolio_textsize";
@@ -1453,7 +1462,7 @@ if(themeSwitch) themeSwitch.addEventListener("click", () => setLightMode(!lightM
 
 // Quem nunca escolheu acompanha a preferência do sistema, inclusive se ela mudar.
 const prefersLight = window.matchMedia("(prefers-color-scheme: light)");
-if(prefersLight.addEventListener){
+if(false && prefersLight.addEventListener){ // o padrão agora é sempre claro
   prefersLight.addEventListener("change", (e) => {
     if(document.documentElement.classList.contains("theme-user-set")) return;
     lightModeOn = e.matches;
@@ -2390,3 +2399,50 @@ document.addEventListener('DOMContentLoaded', () => {
 window.addEventListener('beforeunload', () => {
   if(supportsSpeech) window.speechSynthesis.cancel();
 });
+
+/* ============ MENU DE PERSONALIZAÇÃO (engrenagem) ============ */
+(function(){
+  const btn = document.getElementById("settings-btn");
+  const panel = document.getElementById("settings-panel");
+  if(!btn || !panel) return;
+  const open = (on) => {
+    panel.hidden = !on;
+    btn.setAttribute("aria-expanded", on ? "true" : "false");
+    if(on){ const f = panel.querySelector("button"); if(f) f.focus(); }
+  };
+  btn.addEventListener("click", (e) => { e.stopPropagation(); open(panel.hidden); });
+  document.addEventListener("click", (e) => {
+    if(!panel.hidden && !panel.contains(e.target) && e.target !== btn) open(false);
+  });
+  document.addEventListener("keydown", (e) => {
+    if(e.key === "Escape" && !panel.hidden){ open(false); btn.focus(); }
+  });
+})();
+
+/* ============ PROTÓTIPO EM TELA CHEIA (sem sair da página) ============ */
+(function(){
+  const frame = document.getElementById("vp-frame");
+  const openLink = document.getElementById("vp-open");
+  const closeBtn = document.getElementById("vp-close");
+  if(!frame || !openLink || !closeBtn) return;
+  let opener = null;
+  const setFull = (on) => {
+    frame.classList.toggle("is-full", on);
+    closeBtn.hidden = !on;
+    document.body.style.overflow = on ? "hidden" : "";
+    if(on){ closeBtn.focus(); }
+    else {
+      if(document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(()=>{});
+      if(opener) opener.focus();
+    }
+  };
+  openLink.addEventListener("click", (e) => {
+    e.preventDefault();
+    opener = openLink;
+    setFull(true);
+    if(frame.requestFullscreen) frame.requestFullscreen().catch(()=>{});
+  });
+  closeBtn.addEventListener("click", () => setFull(false));
+  document.addEventListener("keydown", (e) => { if(e.key === "Escape" && frame.classList.contains("is-full")) setFull(false); });
+  document.addEventListener("fullscreenchange", () => { if(!document.fullscreenElement && frame.classList.contains("is-full")) setFull(false); });
+})();
