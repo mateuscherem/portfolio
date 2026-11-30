@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voice to Pay · protótipo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Nunito+Sans:wght@700&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="./bundle/index-Dv_70Uga.js"></script>
+    <link rel="stylesheet" crossorigin href="./bundle/index-vSo2MlIo.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <a id="vp-back" href="../../voice-to-pay.html" hidden>← Voltar ao portfólio</a>
+    <style>
+      #vp-back{ position:fixed; z-index:100; top:16px; left:16px; display:inline-flex; align-items:center; gap:6px; padding:11px 18px; border-radius:999px; background:rgba(255,255,255,.8); backdrop-filter:blur(20px) saturate(180%); -webkit-backdrop-filter:blur(20px) saturate(180%); border:1px solid rgba(0,0,0,.08); box-shadow:0 10px 24px -12px rgba(0,0,0,.35); color:#1d1d1f; font:600 14px/1.2 -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",sans-serif; text-decoration:none; }
+      .vp-standalone .device-stage{ padding-top:72px; }
+      #vp-back:hover{ background:#fff; }
+      #vp-back:focus-visible{ outline:2px solid #0066cc; outline-offset:2px; }
+    </style>
+    <script>
+      /* Só aparece quando o protótipo abre sozinho (tela cheia), não dentro do case. */
+      var show = function(){ document.getElementById("vp-back").hidden = false; document.documentElement.classList.add("vp-standalone"); };
+      try { if (window.top === window.self) show(); } catch (e) { show(); }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cases · Mateus Cherem</title>
+<meta name="description" content="Dois sistemas reais de pagamentos e logística de terminais, com o design conduzido de ponta a ponta." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%232C6B5E%22/%3E%3Ctext x=%2232%22 y=%2242%22 font-family=%22Arial,sans-serif%22 font-size=%2226%22 font-weight=%22700%22 fill=%22white%22 text-anchor=%22middle%22%3EMC%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#2C6B5E" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:title" content="Cases, Mateus Cherem" />
+<meta property="og:description" content="Dois sistemas reais de pagamentos e logística de terminais, com o design conduzido de ponta a ponta." />
+<meta property="og:url" content="https://mateuscherem.github.io/cases.html" />
+<meta property="og:image" content="https://mateuscherem.github.io/assets/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<script>
+/* Applied before first paint so the page never flashes the wrong theme. */
+(function(){
+  try{
+    var d=document.documentElement;
+    var c=localStorage.getItem("mc_portfolio_contrast");
+    if(c==="1") d.classList.add("high-contrast");
+    if(c!==null) d.classList.add("contrast-user-set");
+    if(localStorage.getItem("mc_portfolio_textsize")==="1") d.style.setProperty("--font-scale","1.25");
+    var t=localStorage.getItem("mc_portfolio_theme");
+    if(t){ d.classList.add("theme-user-set"); if(t==="light") d.classList.add("light"); }
+    else if(window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches){ d.classList.add("light"); }
+    d.style.colorScheme = d.classList.contains("light") ? "light" : "dark";
+    var l=localStorage.getItem("mc_portfolio_lang");
+    if(l==="en") d.lang="en-US"; else if(l==="es") d.lang="es-ES";
+    d.classList.add("js");
+  }catch(e){ document.documentElement.classList.add("js"); }
+})();
+</script>
+</head>
+<body>
+
+<a href="#main-content" class="skip-link mono" data-i18n="a11ySkipLink">Pular para o conteúdo principal</a>
+
+<!-- Live region: every state change (contraste, narração, idioma) is announced here -->
+<div id="a11y-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+<header class="statusbar">
+  <div class="statusbar-inner">
+    <div class="status-left">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span class="status-text mono" data-i18n="wordmark">Mateus Cherem, Senior Product Designer</span>
+    </div>
+    <div class="status-right">
+      <nav class="status-nav mono" id="main-nav" aria-label="Navegação principal">
+        <a href="index.html" data-i18n="navImpact">home</a>
+        <a href="cases.html" data-i18n="navCases" aria-current="page">cases</a>
+        <a href="sobre.html" data-i18n="navAbout">sobre</a>
+        <a href="mentorias.html" data-i18n="navMentorias">mentorias</a>
+        <a href="#contact" data-i18n="navContact">contato</a>
+      </nav>
+
+      <div class="a11y-toolbar" role="group" id="a11y-toolbar" aria-label="Ferramentas de acessibilidade">
+        <button type="button" id="contrast-btn" class="a11y-btn" aria-pressed="false" aria-label="Ativar alto contraste" title="Alto contraste">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor" stroke="none"/></svg>
+        </button>
+        <button type="button" id="theme-switch" class="theme-switch" role="switch" aria-checked="false" aria-label="Modo claro" title="Modo claro">
+          <span class="track" aria-hidden="true">
+            <svg class="tw-moon" viewBox="0 0 24 24" focusable="false"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+            <svg class="tw-sun" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4.4"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"/></svg>
+            <span class="thumb"></span>
+          </span>
+        </button>
+        <button type="button" id="textsize-btn" class="a11y-btn" aria-pressed="false" aria-label="Aumentar o tamanho do texto" title="Tamanho do texto">
+          <span class="glyph" aria-hidden="true">A+</span>
+        </button>
+        <div class="narrate-group">
+          <button type="button" id="narrate-btn" class="a11y-btn" aria-pressed="false" aria-label="Ouvir o conteúdo da página" title="Ouvir página">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+          </button>
+          <button type="button" id="narrate-stop-btn" class="a11y-btn" hidden aria-label="Parar narração" title="Parar narração">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="6" width="12" height="12" rx="1.5"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="lang-switch" role="group" aria-label="Seletor de idioma">
+        <button type="button" class="lang-btn" data-lang="pt" aria-pressed="true" aria-label="Mudar para Português"><span aria-hidden="true">🇧🇷</span> PT</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" aria-label="Switch to English"><span aria-hidden="true">🇺🇸</span> EN</button>
+        <button type="button" class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Cambiar a Español"><span aria-hidden="true">🇪🇸</span> ES</button>
+      </div>
+
+      <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menu de navegação">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Navegação principal (mobile)">
+    <ul>
+      <li><a href="index.html" data-i18n="navImpact">home</a></li>
+      <li><a href="cases.html" data-i18n="navCases" aria-current="page">cases</a></li>
+      <li><a href="sobre.html" data-i18n="navAbout">sobre</a></li>
+      <li><a href="mentorias.html" data-i18n="navMentorias">mentorias</a></li>
+      <li><a href="#contact" data-i18n="navContact">contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="wrap" id="main-content" tabindex="-1">
+
+  <!-- CASES -->
+  <section id="cases" aria-labelledby="cases-heading">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-tag mono">02 · <span data-i18n="sectionTagCases">cases</span></div>
+        <h1 id="cases-heading" data-i18n="casesHeading">Seleção de trabalhos</h1>
+      </div>
+      <p class="section-note" data-i18n="casesNote">Alguns projetos dos últimos anos, entre maquininha, celular, totem, plataforma B2B e design system. Os da Ger7 são soluções white-label; as marcas nas telas de exemplo são fictícias.</p>
+    </div>
+
+    <a class="vp-teaser reveal" href="voice-to-pay.html">
+      <span class="vp-teaser-media"><img src="prototipos/voice-to-pay/assets/a7885.svg" alt="" width="120" height="120"></span>
+      <span class="vp-teaser-body">
+        <span class="nh-meta"><span data-i18n="vpTeaserTag">Novo · protótipo navegável</span><span class="chip">Sicoob</span></span>
+        <span class="nh-title" data-i18n="vpTeaserTitle">Venda por voz no SmartPOS</span>
+        <span class="nh-text" data-i18n="vpTeaserText">Teste o protótipo direto no navegador: segure o botão lateral e fale a venda.</span>
+        <span class="nh-link" data-i18n="vpTeaserLink">Abrir o case →</span>
+      </span>
+    </a>
+    <article class="case-item reveal" id="case-sicoob-logistica">
+    <div class="case">
+      <div class="case-meta">
+        <span class="case-id mono" data-i18n="s2Id">SICOOB · 02</span>
+        <h3 data-i18n="s2Title">Sicoob: gestão de logística</h3>
+        <div class="sub mono"><span data-i18n="s2Sub">Sicoob Confederação · Sisbr</span><span class="chip">Sicoob</span></div>
+        <div class="case-tags">
+          <span data-i18n="s2Tag1">Plataforma B2B</span>
+          <span data-i18n="s2Tag2">Estoque</span>
+          <span data-i18n="s2Tag3">Alçada de aprovação</span>
+        </div>
+        <figure class="case-device case-device--laptop">
+          <div class="mbp" data-mbp aria-hidden="true">
+            <div class="mbp-lid"><div class="mbp-screen"><img src="assets/shots/screen-logistica.webp" alt="" loading="lazy" width="1280" height="800"><span class="mbp-shade"></span></div></div>
+            <div class="mbp-base"><span class="mbp-notch"></span></div>
+          </div>
+        </figure>
+      </div>
+      <div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelProblem">Problema</span>
+          <p data-i18n="s2Problem">A rede de cooperativas precisava planejar, distribuir e aprovar terminais de pagamento. O processo vivia fragmentado entre planilhas, aprovações combinadas por fora do sistema e times que não enxergavam o mesmo número de estoque.</p>
+        </div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelAction">Minha atuação</span>
+          <p data-i18n="s2Action">Liderei o desenho de ponta a ponta, conduzindo a pesquisa com quem opera o processo e alinhando cada decisão com PMs, engenharia e as áreas de negócio.</p>
+          <ul>
+            <li data-i18n="s2Li1">Planejamento de consumo e estoque por cooperativa e ponto de atendimento</li>
+            <li data-i18n="s2Li2">Fluxo de alçada entre times, com rastreabilidade do pedido até a aprovação final</li>
+            <li data-i18n="s2Li3">Indicadores de pendente, em trânsito e disponível na mesma leitura</li>
+            <li data-i18n="s2Li4">Configuração de parâmetros e ordens de serviço no mesmo módulo</li>
+          </ul>
+        </div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelResult">Resultado</span>
+          <p data-i18n="s2Result">Um fluxo único, testado com os usuários operacionais, que substitui etapas manuais por decisões guiadas dentro do produto. A aprovação deixou de ser combinada por fora e passou a ter registro.</p>
+        </div>
+      </div>
+    </div>
+
+    <figure class="gallery">
+      <div class="shots-grid wide" style="--n:2">
+          <a class="shot" href="assets/shots/sicoob-log-boas.webp" data-gallery="sicooblog">
+            <img src="assets/shots/sicoob-log-boas-thumb.webp" alt="" data-i18n-alt="aLogBoas" loading="lazy" width="560" height="486">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nLogBoas">Boas-vindas</span>
+          </a>
+          <a class="shot" href="assets/shots/sicoob-log-painel.webp" data-gallery="sicooblog">
+            <img src="assets/shots/sicoob-log-painel-thumb.webp" alt="" data-i18n-alt="aLogPainel" loading="lazy" width="560" height="486">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nLogPainel">Painel de controle</span>
+          </a>
+      </div>
+      <figcaption data-i18n="s2Caption">Painel de Controle do planejamento, no Sisbr.</figcaption>
+    </figure>
+    </article>
+    <article class="case-item reveal" id="case-ger7-smartpos">
+    <div class="case">
+      <div class="case-meta">
+        <span class="case-id mono" data-i18n="g2Id">GER7 · 05</span>
+        <h3 data-i18n="g2Title">Ger7: SmartPOS</h3>
+        <div class="sub mono"><span data-i18n="g2Sub">Ger7 Sistemas · Android POS</span><span class="chip">Ger7</span><span class="chip">White-label</span></div>
+        <div class="case-tags">
+          <span data-i18n="g2Tag1">Frente de pagamento</span>
+          <span data-i18n="g2Tag2">SmartPOS</span>
+          <span data-i18n="g2Tag3">Fluxo de venda</span>
+        </div>
+        <figure class="case-device">
+          <img src="assets/shots/mock-trio.webp" alt="" data-i18n-alt="aP2Dev" loading="lazy" width="1000" height="890">
+          <figcaption class="mono" data-i18n="deviceP2">.</figcaption>
+        </figure>
+      </div>
+      <div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelProblem">Problema</span>
+          <p data-i18n="g2Problem">A tela de venda é onde o operador passa o dia inteiro e onde qualquer hesitação vira fila. Ela precisa caber num aparelho de mão, funcionar com pouca luz e a mão ocupada, e não exigir treino formal de quem entra no caixa amanhã.</p>
+        </div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelAction">Minha atuação</span>
+          <p data-i18n="g2Action">Desenhei a home de venda para responder três perguntas antes de qualquer toque: o que este aparelho aceita, qual é a ação principal e onde ficam as operações do dia. As bandeiras aceitas ficam visíveis de saída, pagamento e menu ocupam a área de maior alcance do polegar, e Pix, reimpressão e pós-venda entram numa faixa secundária que não compete com a venda.</p>
+        </div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelResult">Resultado</span>
+          <p data-i18n="g2Result">Um caminho curto até a venda, com as operações de suporte por perto mas nunca no meio. A mesma estrutura sustenta o aparelho de mão e o de balcão, sem redesenhar a tela para cada formato.</p>
+        </div>
+      </div>
+    </div>
+
+    <figure class="gallery">
+      <div class="shots-grid " style="--n:4">
+          <a class="shot" href="assets/shots/ger7-pos7-home.webp" data-gallery="ger7pos">
+            <img src="assets/shots/ger7-pos7-home-thumb.webp" alt="" data-i18n-alt="aPos7Home" loading="lazy" width="364" height="700">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nPos7Home">Home</span>
+          </a>
+          <a class="shot" href="assets/shots/ger7-pos7-credito.webp" data-gallery="ger7pos">
+            <img src="assets/shots/ger7-pos7-credito-thumb.webp" alt="" data-i18n-alt="aPos7Cred" loading="lazy" width="364" height="700">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nPos7Cred">Crédito à vista</span>
+          </a>
+          <a class="shot" href="assets/shots/ger7-pos7-autorizado.webp" data-gallery="ger7pos">
+            <img src="assets/shots/ger7-pos7-autorizado-thumb.webp" alt="" data-i18n-alt="aPos7Aut" loading="lazy" width="364" height="700">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nPos7Aut">Autorizado</span>
+          </a>
+          <a class="shot" href="assets/shots/ger7-pos7-devolucao.webp" data-gallery="ger7pos">
+            <img src="assets/shots/ger7-pos7-devolucao-thumb.webp" alt="" data-i18n-alt="aPos7Dev" loading="lazy" width="364" height="700">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nPos7Dev">Devolução</span>
+          </a>
+      </div>
+      <figcaption data-i18n="g2Caption">Home do POS7 no terminal Sunmi P2.</figcaption>
+    </figure>
+    </article>
+    <article class="case-item reveal" id="case-ger7-ds">
+    <div class="case">
+      <div class="case-meta">
+        <span class="case-id mono" data-i18n="g5Id">GER7 · 04</span>
+        <h3 data-i18n="g5Title">Ger7: Design System</h3>
+        <div class="sub mono"><span data-i18n="g5Sub">Ger7 Sistemas · tokens, componentes e ícones</span><span class="chip">Ger7</span><span class="chip">White-label</span></div>
+        <div class="case-tags">
+          <span data-i18n="g5Tag1">Design Tokens</span>
+          <span data-i18n="g5Tag2">Componentes</span>
+          <span data-i18n="g5Tag3">Acessibilidade</span>
+        </div>
+        <figure class="case-device case-device--laptop">
+          <div class="mbp" data-mbp aria-hidden="true">
+            <div class="mbp-lid"><div class="mbp-screen"><img class="mbp-contain" src="assets/shots/ds-01-cor.svg" alt="" loading="lazy" width="1200" height="860"><span class="mbp-shade"></span></div></div>
+            <div class="mbp-base"><span class="mbp-notch"></span></div>
+          </div>
+          <figcaption class="mono" data-i18n="deviceDsMac">.</figcaption>
+        </figure>
+      </div>
+      <div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelProblem">Problema</span>
+          <p data-i18n="g5Problem">Launcher, loja e frente de pagamento eram construídos por frentes diferentes, em ritmos diferentes. Sem base comum, o mesmo botão nascia com três alturas, o laranja da marca aparecia em quatro tons e cada tela resolvia espaçamento no olho.</p>
+        </div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelAction">Minha atuação</span>
+          <p data-i18n="g5Action">Propus e conduzi o sistema a partir do que já rodava em produção, em vez de começar de uma folha em branco. Amostrei as telas existentes, medi os contrastes reais e devolvi ao time uma base já decidida.</p>
+          <ul>
+            <li data-i18n="g5Li1">Escala neutra de oito degraus e cor de marca em quatro estados, com contraste medido</li>
+            <li data-i18n="g5Li2">Escala tipográfica curta o bastante para o time decorar, com piso de 15px no corpo</li>
+            <li data-i18n="g5Li3">Componentes documentados com todos os estados, inclusive foco, erro e vazio</li>
+            <li data-i18n="g5Li4">Caminho combinado para o caso excepcional, com prazo de resposta conhecido</li>
+          </ul>
+        </div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelResult">Resultado</span>
+          <p data-i18n="g5Result">A base passou a decidir antes da tela. O laranja virou sinal de ação e nada mais, o alvo de toque virou regra de 48px em vez de discussão por sprint, e produto novo começa da biblioteca.</p>
+        </div>
+      </div>
+    </div>
+
+    <figure class="gallery">
+      <div class="shots-grid ds" style="--n:4">
+          <a class="shot" href="assets/shots/ds-01-cor.svg" data-gallery="ger7ds">
+            <img class="mbp-contain" src="assets/shots/ds-01-cor.svg" alt="" data-i18n-alt="sgDsCorAlt" loading="lazy" width="1200" height="860">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="sgDsCor">Cor</span>
+          </a>
+          <a class="shot" href="assets/shots/ds-02-tipografia.svg" data-gallery="ger7ds">
+            <img src="assets/shots/ds-02-tipografia.svg" alt="" data-i18n-alt="sgDsTipoAlt" loading="lazy" width="1200" height="860">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="sgDsTipo">Tipografia</span>
+          </a>
+          <a class="shot" href="assets/shots/ds-03-componentes.svg" data-gallery="ger7ds">
+            <img src="assets/shots/ds-03-componentes.svg" alt="" data-i18n-alt="sgDsCompAlt" loading="lazy" width="1200" height="860">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="sgDsComp">Componentes</span>
+          </a>
+          <a class="shot" href="assets/shots/ds-04-icones.svg" data-gallery="ger7ds">
+            <img src="assets/shots/ds-04-icones.svg" alt="" data-i18n-alt="sgDsIconAlt" loading="lazy" width="1200" height="860">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="sgDsIcon">Ícones</span>
+          </a>
+      </div>
+      <figcaption data-i18n="g5Caption">Quatro painéis do sistema. As cores foram amostradas das telas em produção. O laranja #ED7B22 tem 7,4:1 sobre preto.</figcaption>
+    </figure>
+    </article>
+    <article class="case-item reveal" id="case-ger7-tap2pay">
+    <div class="case">
+      <div class="case-meta">
+        <span class="case-id mono" data-i18n="g3Id">GER7 · 02</span>
+        <h3 data-i18n="g3Title">Ger7: Tap2Pay</h3>
+        <div class="sub mono"><span data-i18n="g3Sub">Ger7 Sistemas · pagamento por aproximação sem terminal</span><span class="chip">Ger7</span><span class="chip">White-label</span></div>
+        <div class="case-tags">
+          <span data-i18n="g3Tag1">NFC</span>
+          <span data-i18n="g3Tag2">Onboarding</span>
+          <span data-i18n="g3Tag3">Provisionamento</span>
+        </div>
+        <figure class="case-device case-device--duo">
+          <img src="assets/shots/iphone-duo-tap2pay.webp" alt="" data-i18n-alt="aDevTap2Pay" loading="lazy" width="900" height="1157">
+          <figcaption class="mono" data-i18n="deviceTap2Pay">.</figcaption>
+        </figure>
+      </div>
+      <div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelProblem">Problema</span>
+          <p data-i18n="g3Problem">Aceitar cartão sem maquininha pede do lojista um gesto que ele nunca fez: encostar o cartão do cliente no próprio telefone. E como a antena NFC fica atrás, a tentativa natural (aproximar na frente da tela) é justamente a que falha. Antes disso ainda existe a etapa que ninguém gosta: identificar o equipamento e vinculá-lo à conta.</p>
+        </div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelAction">Minha atuação</span>
+          <p data-i18n="g3Action">Tratei a instrução como parte do fluxo, não como texto de ajuda em outro lugar. O gesto correto vive na tela em que ele acontece, com ilustração das duas mãos na posição certa, destaque tipográfico em “parte de trás do celular” e progresso visível de quantas etapas faltam. O onboarding e o vínculo do equipamento entraram no mesmo padrão: uma decisão por tela, sempre com saída visível.</p>
+        </div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelResult">Resultado</span>
+          <p data-i18n="g3Result">A dúvida passou a ser respondida onde ela nasce. É uma correção barata de fazer no desenho e cara de descobrir depois, quando já virou chamado de suporte.</p>
+        </div>
+      </div>
+    </div>
+
+    <figure class="gallery">
+      <div class="shots-grid " style="--n:5">
+          <a class="shot" href="assets/shots/ger7-tap-onboarding.webp" data-gallery="ger7tap">
+            <img src="assets/shots/ger7-tap-onboarding-thumb.webp" alt="" data-i18n-alt="aTapOnb" loading="lazy" width="364" height="700">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nTapOnb">Onboarding</span>
+          </a>
+          <a class="shot" href="assets/shots/ger7-tap-home.webp" data-gallery="ger7tap">
+            <img src="assets/shots/ger7-tap-home-thumb.webp" alt="" data-i18n-alt="aTapHome" loading="lazy" width="364" height="700">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nTapHome">Home</span>
+          </a>
+          <a class="shot" href="assets/shots/ger7-tap-nfc.webp" data-gallery="ger7tap">
+            <img src="assets/shots/ger7-tap-nfc-thumb.webp" alt="" data-i18n-alt="aTapNfc" loading="lazy" width="364" height="700">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nTapNfc">Aproximação</span>
+          </a>
+          <a class="shot" href="assets/shots/ger7-tap-id.webp" data-gallery="ger7tap">
+            <img src="assets/shots/ger7-tap-id-thumb.webp" alt="" data-i18n-alt="aTapId" loading="lazy" width="364" height="700">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nTapId">ID do equipamento</span>
+          </a>
+          <a class="shot" href="assets/shots/ger7-tap-comprovante.webp" data-gallery="ger7tap">
+            <img src="assets/shots/ger7-tap-comprovante-thumb.webp" alt="" data-i18n-alt="aTapCompr" loading="lazy" width="364" height="700">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nTapCompr">Comprovante</span>
+          </a>
+      </div>
+      <figcaption data-i18n="g3Caption">Etapa de aproximação do Tap2Pay.</figcaption>
+    </figure>
+    </article>
+    <article class="case-item reveal" id="case-sicoob-ciclo">
+    <div class="case">
+      <div class="case-meta">
+        <span class="case-id mono" data-i18n="s3Id">SICOOB · 03</span>
+        <h3 data-i18n="s3Title">Sicoob: ciclo de vida</h3>
+        <div class="sub mono"><span data-i18n="s3Sub">Sicoob Confederação · Sisbr</span><span class="chip">Sicoob</span></div>
+        <div class="case-tags">
+          <span data-i18n="s3Tag1">Plataforma B2B</span>
+          <span data-i18n="s3Tag2">Inatividade</span>
+          <span data-i18n="s3Tag3">Retenção</span>
+        </div>
+        <figure class="case-device case-device--laptop">
+          <div class="mbp" data-mbp aria-hidden="true">
+            <div class="mbp-lid"><div class="mbp-screen"><img src="assets/shots/screen-ciclo.webp" alt="" loading="lazy" width="1280" height="800"><span class="mbp-shade"></span></div></div>
+            <div class="mbp-base"><span class="mbp-notch"></span></div>
+          </div>
+          <figcaption class="mono" data-i18n="deviceSisbrMac">.</figcaption>
+        </figure>
+      </div>
+      <div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelProblem">Problema</span>
+          <p data-i18n="s3Problem">Um estabelecimento que para de transacionar raramente avisa. Quando a perda aparece no fechamento do mês, já não há o que fazer, e a informação existia, espalhada entre relatórios que ninguém abria toda semana.</p>
+        </div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelAction">Minha atuação</span>
+          <p data-i18n="s3Action">Desenhei o painel em torno do tempo, não do volume: as faixas de inatividade por número de dias organizam a lista antes de qualquer filtro, para que a equipe veja primeiro quem ainda dá para recuperar.</p>
+        </div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelResult">Resultado</span>
+          <p data-i18n="s3Result">A inatividade passou a aparecer enquanto ainda há prazo de reação, em vez de virar número no fechamento. A mesma tela serve para diagnóstico e para ação, sem exportar nada.</p>
+        </div>
+      </div>
+    </div>
+
+    <figure class="gallery">
+      <div class="shots-grid wide" style="--n:2">
+          <a class="shot" href="assets/shots/sicoob-ciclo-inatividade.webp" data-gallery="sicoobciclo">
+            <img src="assets/shots/sicoob-ciclo-inatividade-thumb.webp" alt="" data-i18n-alt="aCicloInat" loading="lazy" width="560" height="486">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nCicloInat">Painel de inatividade</span>
+          </a>
+          <a class="shot" href="assets/shots/sicoob-ciclo-regras.webp" data-gallery="sicoobciclo">
+            <img src="assets/shots/sicoob-ciclo-regras-thumb.webp" alt="" data-i18n-alt="aCicloRegras" loading="lazy" width="560" height="486">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nCicloRegras">Regras de inatividade</span>
+          </a>
+      </div>
+      <figcaption data-i18n="s3Caption">Painel de Inatividade do Ciclo de Vida, no Sisbr.</figcaption>
+    </figure>
+    </article>
+    <article class="case-item reveal" id="case-sicoob-sipag">
+    <div class="case">
+      <div class="case-meta">
+        <span class="case-id mono" data-i18n="s1Id">SICOOB · 01</span>
+        <h3 data-i18n="s1Title">Sicoob: SmartPOS</h3>
+        <div class="sub mono"><span data-i18n="s1Sub">Sicoob Confederação · Android</span><span class="chip">Sicoob</span></div>
+        <div class="case-tags">
+          <span data-i18n="s1Tag1">Frente de captura</span>
+          <span data-i18n="s1Tag2">Terminal</span>
+          <span data-i18n="s1Tag3">Pós-venda</span>
+        </div>
+        <figure class="case-device">
+          <img src="assets/shots/mock-sipag.webp" alt="" data-i18n-alt="aSipagDev" loading="lazy" width="640" height="1070">
+          <figcaption class="mono" data-i18n="deviceSipag">.</figcaption>
+        </figure>
+      </div>
+      <div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelProblem">Problema</span>
+          <p data-i18n="s1Problem">A cooperativa entrega a maquininha para lojistas de perfis muito diferentes, da padaria ao consultório, sem treinamento presencial. A tela inicial precisa ser autoexplicativa para quem nunca operou um terminal e rápida para quem opera o dia inteiro.</p>
+        </div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelAction">Minha atuação</span>
+          <p data-i18n="s1Action">Desenhei a home de captura em torno de uma única pergunta: qual é o valor da venda. O teclado de valor ocupa o centro, as bandeiras aceitas pela instituição aparecem sem que seja preciso procurar, e pós-venda e menu ficam na base, ao alcance do polegar mas fora do caminho da venda.</p>
+        </div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelResult">Resultado</span>
+          <p data-i18n="s1Result">Uma tela que ensina enquanto é usada. Quem opera pela primeira vez consegue concluir uma venda sem instrução externa, e quem opera todo dia chega ao valor em um toque. O trabalho fez parte da evolução para a Sipag 2.0, que levou os terminais para o Android: uma base de cerca de 380 mil maquininhas em operação em 2024, que transacionou R$ 81,8 bilhões em 2025.</p>
+        </div>
+      </div>
+    </div>
+
+    <figure class="gallery">
+      <div class="shots-grid " style="--n:3">
+          <a class="shot" href="assets/shots/sicoob-sipag-home.webp" data-gallery="sicoobpos">
+            <img src="assets/shots/sicoob-sipag-home-thumb.webp" alt="" data-i18n-alt="aSipagHome" loading="lazy" width="364" height="700">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nSipagHome">Home</span>
+          </a>
+          <a class="shot" href="assets/shots/sicoob-sipag-menu.webp" data-gallery="sicoobpos">
+            <img src="assets/shots/sicoob-sipag-menu-thumb.webp" alt="" data-i18n-alt="aSipagMenu" loading="lazy" width="364" height="700">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nSipagMenu">Menu</span>
+          </a>
+          <a class="shot" href="assets/shots/sicoob-sipag-pagamento.webp" data-gallery="sicoobpos">
+            <img src="assets/shots/sicoob-sipag-pagamento-thumb.webp" alt="" data-i18n-alt="aSipagPag" loading="lazy" width="364" height="700">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nSipagPag">Pagamento</span>
+          </a>
+      </div>
+      <figcaption data-i18n="s1Caption">Tela inicial do Sipag no terminal.</figcaption>
+    </figure>
+    </article>
+    <article class="case-item reveal" id="case-ger7-launcher">
+    <div class="case">
+      <div class="case-meta">
+        <span class="case-id mono" data-i18n="g1Id">GER7 · 01</span>
+        <h3 data-i18n="g1Title">Ger7: widgets, launcher e Ger7 Store</h3>
+        <div class="sub mono"><span data-i18n="g1Sub">Ger7 Sistemas · Android POS</span><span class="chip">Ger7</span><span class="chip">White-label</span></div>
+        <div class="case-tags">
+          <span data-i18n="g1Tag1">Launcher</span>
+          <span data-i18n="g1Tag2">Loja de aplicativos</span>
+          <span data-i18n="g1Tag3">Android POS</span>
+        </div>
+        <figure class="case-device">
+          <img src="assets/shots/mock-widgets.webp" alt="" data-i18n-alt="aDevLauncher" loading="lazy" width="640" height="1070">
+          <figcaption class="mono" data-i18n="deviceLauncher">.</figcaption>
+        </figure>
+      </div>
+      <div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelProblem">Problema</span>
+          <p data-i18n="g1Problem">O terminal chega ao lojista como hardware genérico rodando Android puro. Sem uma camada própria, o aparelho se comporta como um tablet: o lojista se perde em ajustes de sistema que não são dele, e cada aplicativo do ecossistema depende de um técnico com o equipamento em mãos para ser instalado.</p>
+        </div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelAction">Minha atuação</span>
+          <p data-i18n="g1Action">Liderei essa camada de ponta a ponta, com engenharia e com o time de campo. Uma decisão simples orientou cada tela: tratar o aparelho como produto, não como um Android com aplicativos soltos por cima.</p>
+          <ul>
+            <li data-i18n="g1Li1">Home com widgets de relógio, clima e previsão, sobre papel de parede próprio</li>
+            <li data-i18n="g1Li2">Central de controle e ajustes do aparelho no vocabulário do lojista</li>
+            <li data-i18n="g1Li3">Modo técnico atrás de autenticação, separando quem instala de quem vende</li>
+            <li data-i18n="g1Li4">Ger7 Store com catálogo, busca, ficha de aplicativo e atualização no próprio terminal</li>
+          </ul>
+        </div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelResult">Resultado</span>
+          <p data-i18n="g1Result">O terminal ganhou um caminho único e previsível: pagamento, aplicativos e ajustes no mesmo lugar. Publicar ou atualizar um aplicativo deixou de exigir deslocamento até o cliente, e a base de componentes criada aqui virou o ponto de partida das outras frentes.</p>
+        </div>
+      </div>
+    </div>
+
+    <figure class="gallery">
+      <div class="shots-grid " style="--n:5">
+          <a class="shot" href="assets/shots/ger7-widgets.webp" data-gallery="ger7">
+            <img src="assets/shots/ger7-widgets-thumb.webp" alt="" data-i18n-alt="aWidgets" loading="lazy" width="364" height="700">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nWidgets">Widgets</span>
+          </a>
+          <a class="shot" href="assets/shots/ger7-launcher-controle.webp" data-gallery="ger7">
+            <img src="assets/shots/ger7-launcher-controle-thumb.webp" alt="" data-i18n-alt="aLauncherCtrl" loading="lazy" width="364" height="700">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nLauncherCtrl">Central de controle</span>
+          </a>
+          <a class="shot" href="assets/shots/ger7-launcher-config.webp" data-gallery="ger7">
+            <img src="assets/shots/ger7-launcher-config-thumb.webp" alt="" data-i18n-alt="aLauncherCfg" loading="lazy" width="364" height="700">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nLauncherCfg">Configurações</span>
+          </a>
+          <a class="shot" href="assets/shots/ger7-store-home.webp" data-gallery="ger7">
+            <img src="assets/shots/ger7-store-home-thumb.webp" alt="" data-i18n-alt="aStoreHome" loading="lazy" width="364" height="700">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nStoreHome">Ger7 Store</span>
+          </a>
+          <a class="shot" href="assets/shots/ger7-store-app.webp" data-gallery="ger7">
+            <img src="assets/shots/ger7-store-app-thumb.webp" alt="" data-i18n-alt="aStoreApp" loading="lazy" width="364" height="700">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nStoreApp">Ficha do app</span>
+          </a>
+      </div>
+      <figcaption data-i18n="g1Caption">Nove telas do launcher e da Ger7 Store. Clique para percorrer a galeria.</figcaption>
+    </figure>
+    </article>
+    <article class="case-item reveal" id="case-ger7-totem">
+    <div class="case">
+      <div class="case-meta">
+        <span class="case-id mono" data-i18n="g4Id">GER7 · 03</span>
+        <h3 data-i18n="g4Title">Ger7: autoatendimento</h3>
+        <div class="sub mono"><span data-i18n="g4Sub">Ger7 Sistemas · Mobbuy · totem Gertec SK210</span><span class="chip">Ger7</span><span class="chip">White-label</span></div>
+        <div class="case-tags">
+          <span data-i18n="g4Tag1">Autoatendimento</span>
+          <span data-i18n="g4Tag2">Quiosque</span>
+          <span data-i18n="g4Tag3">Tela ociosa</span>
+        </div>
+        <figure class="case-device">
+          <img src="assets/shots/ger7-totem-device-thumb.webp" alt="" data-i18n-alt="aTotemDev" loading="lazy" width="187" height="420">
+          <figcaption class="mono" data-i18n="deviceTotem">.</figcaption>
+        </figure>
+      </div>
+      <div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelProblem">Problema</span>
+          <p data-i18n="g4Problem">O totem fica sozinho num corredor e ninguém explica o que ele faz. Se a tela parada não convencer em poucos segundos, a pessoa passa reto, e quem para não tem atendente ao lado para tirar dúvida.</p>
+        </div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelAction">Minha atuação</span>
+          <p data-i18n="g4Action">Liderei a jornada a partir de uma inversão simples: o estado que mais aparece no dia não é nenhuma tela de fluxo, é a tela parada. Comecei por ela e desenhei o resto a partir dali, com carrossel de chamadas, ilustração própria por serviço e alvos de toque dimensionados para uso em pé.</p>
+        </div>
+        <div class="case-block">
+          <span class="label mono" data-i18n="labelResult">Resultado</span>
+          <p data-i18n="g4Result">A tela parada virou vitrine. Em vez de um botão sozinho num fundo branco, o totem mostra em rodízio o que resolve (IPVA, boleto e recarga) e só depois convida a começar. A pessoa entende o que ganha antes de precisar tocar em qualquer coisa.</p>
+        </div>
+      </div>
+    </div>
+
+    <figure class="gallery">
+      <div class="shots-grid " style="--n:3">
+          <a class="shot" href="assets/shots/ger7-totem-ocioso.svg" data-gallery="ger7totem">
+            <img src="assets/shots/ger7-totem-ocioso.svg" alt="" data-i18n-alt="aOcioso" loading="lazy" width="800" height="1280">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nOcioso">Tela ociosa</span>
+          </a>
+          <a class="shot" href="assets/shots/ger7-mobbuy-boletos.webp" data-gallery="ger7totem">
+            <img src="assets/shots/ger7-mobbuy-boletos-thumb.webp" alt="" data-i18n-alt="aBoletos" loading="lazy" width="364" height="700">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nBoletos">Pagar boletos</span>
+          </a>
+          <a class="shot" href="assets/shots/ger7-mobbuy-detran.webp" data-gallery="ger7totem">
+            <img src="assets/shots/ger7-mobbuy-detran-thumb.webp" alt="" data-i18n-alt="aDetran" loading="lazy" width="364" height="700">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>
+            <span class="shot-name mono" data-i18n="nDetran">Débitos do Detran</span>
+          </a>
+      </div>
+      <figcaption data-i18n="g4Caption">Tela ociosa em movimento. O carrossel roda de verdade: são as três chamadas alternando.</figcaption>
+    </figure>
+    </article>
+  </section>
+
+</main>
+
+<div class="wrap">
+  <!-- FOOTER -->
+  <footer id="contact">
+    <div class="footer-top reveal">
+      <div class="footer-intro">
+        <figure class="footer-photo">
+          <img src="assets/shots/mateus.webp" alt="" data-i18n-alt="photoAlt" width="600" height="600" loading="lazy">
+        </figure>
+        <h2 data-i18n="footerHeading">Contato</h2>
+      </div>
+      <div class="footer-links mono">
+        <div class="contact-row">
+          <a href="mailto:cheremateus@gmail.com" aria-label="Enviar e-mail para cheremateus@gmail.com">cheremateus@gmail.com</a>
+          <button type="button" class="copy-btn" data-copy="cheremateus@gmail.com" aria-label="Copiar o e-mail cheremateus@gmail.com">copiar</button>
+        </div>
+        <a href="https://www.linkedin.com/in/mateuscherem/" target="_blank" rel="noopener" aria-label="Abrir perfil do LinkedIn (nova aba)">linkedin.com/in/mateuscherem</a>
+        <button type="button" class="resume-link mono" id="resume-btn" data-i18n="footerResume">baixar currículo</button>
+      </div>
+    </div>
+    <div class="footer-bottom mono">
+      <span data-i18n="footerCopyright">© 2026 Mateus Cherem</span>
+      <span data-i18n="footerLocation">São Paulo, Brasil</span>
+    </div>
+  </footer>
+</div>
+
+<div class="dl-overlay" id="dl-overlay">
+  <div class="dl" id="dl-dialog" role="dialog" aria-modal="true" aria-labelledby="dl-title">
+    <div class="dl-head">
+      <h2 id="dl-title" data-i18n="dlTitle">Baixar documentos</h2>
+      <button type="button" class="reader-close" id="dl-close" aria-label="Fechar" data-i18n-aria="dlClose">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="dl-body">
+      <section class="dl-group">
+        <h3 data-i18n="dlCv">Currículo</h3>
+        <div class="dl-row">
+          <span class="dl-lang mono" data-i18n="dlPt">Português</span>
+          <a class="dl-btn" href="assets/docs/mateus-cherem-cv-pt.pdf" download>PDF</a>
+          <a class="dl-btn" href="assets/docs/mateus-cherem-cv-pt.docx" download>Word</a>
+        </div>
+        <div class="dl-row">
+          <span class="dl-lang mono" data-i18n="dlEn">English</span>
+          <a class="dl-btn" href="assets/docs/mateus-cherem-cv-en.pdf" download>PDF</a>
+          <a class="dl-btn" href="assets/docs/mateus-cherem-cv-en.docx" download>Word</a>
+        </div>
+      </section>
+      <section class="dl-group">
+        <h3 data-i18n="dlLetter">Carta de apresentação</h3>
+        <div class="dl-row">
+          <span class="dl-lang mono" data-i18n="dlEn">English</span>
+          <a class="dl-btn" href="assets/docs/mateus-cherem-cover-letter-en.pdf" download>PDF</a>
+          <a class="dl-btn" href="assets/docs/mateus-cherem-cover-letter-en.docx" download>Word</a>
+        </div>
+        <div class="dl-row">
+          <span class="dl-lang mono" data-i18n="dlPt">Português</span>
+          <a class="dl-btn" href="assets/docs/mateus-cherem-carta-apresentacao-pt.pdf" download>PDF</a>
+          <a class="dl-btn" href="assets/docs/mateus-cherem-carta-apresentacao-pt.docx" download>Word</a>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galeria de telas do projeto" data-i18n-aria="lightboxLabel">
+  <div class="lightbox-head">
+    <div class="lightbox-meta">
+      <div class="lightbox-group mono" id="lightbox-group"></div>
+      <div class="lightbox-counter" id="lightbox-counter"></div>
+    </div>
+    <div class="lightbox-tools">
+      <a class="lb-btn" id="lightbox-open" href="#" target="_blank" rel="noopener" aria-label="Abrir a imagem original em nova aba" data-i18n-aria="lightboxOpen">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+      </a>
+      <button type="button" class="lb-btn" id="lightbox-close" aria-label="Fechar a galeria" data-i18n-aria="lightboxClose">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="lightbox-stage" id="lightbox-stage">
+    <button type="button" class="lb-btn lightbox-nav prev" id="lightbox-prev" aria-label="Tela anterior" data-i18n-aria="lightboxPrev">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <img id="lightbox-img" src="" alt="">
+    <button type="button" class="lb-btn lightbox-nav next" id="lightbox-next" aria-label="Próxima tela" data-i18n-aria="lightboxNext">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+
+  <div class="lightbox-foot">
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+    <div class="lightbox-rail" id="lightbox-rail"></div>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

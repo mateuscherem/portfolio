@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Venda por voz · Mateus Cherem</title>
+<meta name="description" content="Case de Mateus Cherem: venda por voz no SmartPOS, com protótipo navegável de acionamento, escuta, erro e confirmação." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%232C6B5E%22/%3E%3Ctext x=%2232%22 y=%2242%22 font-family=%22Arial,sans-serif%22 font-size=%2226%22 font-weight=%22700%22 fill=%22white%22 text-anchor=%22middle%22%3EMC%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#2C6B5E" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:title" content="Venda por voz · Mateus Cherem" />
+<meta property="og:description" content="Case de Mateus Cherem: venda por voz no SmartPOS, com protótipo navegável de acionamento, escuta, erro e confirmação." />
+<meta property="og:url" content="https://mateuscherem.github.io/voice-to-pay.html" />
+<meta property="og:image" content="https://mateuscherem.github.io/assets/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<script>
+/* Applied before first paint so the page never flashes the wrong theme. */
+(function(){
+  try{
+    var d=document.documentElement;
+    var c=localStorage.getItem("mc_portfolio_contrast");
+    if(c==="1") d.classList.add("high-contrast");
+    if(c!==null) d.classList.add("contrast-user-set");
+    if(localStorage.getItem("mc_portfolio_textsize")==="1") d.style.setProperty("--font-scale","1.25");
+    var t=localStorage.getItem("mc_portfolio_theme");
+    if(t){ d.classList.add("theme-user-set"); if(t==="light") d.classList.add("light"); }
+    else if(window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches){ d.classList.add("light"); }
+    d.style.colorScheme = d.classList.contains("light") ? "light" : "dark";
+    var l=localStorage.getItem("mc_portfolio_lang");
+    if(l==="en") d.lang="en-US"; else if(l==="es") d.lang="es-ES";
+    d.classList.add("js");
+  }catch(e){ document.documentElement.classList.add("js"); }
+})();
+</script>
+</head>
+<body>
+
+<a href="#main-content" class="skip-link mono" data-i18n="a11ySkipLink">Pular para o conteúdo principal</a>
+
+<!-- Live region: every state change (contraste, narração, idioma) is announced here -->
+<div id="a11y-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+<header class="statusbar">
+  <div class="statusbar-inner">
+    <div class="status-left">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span class="status-text mono" data-i18n="wordmark">Mateus Cherem, Senior Product Designer</span>
+    </div>
+    <div class="status-right">
+      <nav class="status-nav mono" id="main-nav" aria-label="Navegação principal">
+        <a href="index.html" data-i18n="navImpact">home</a>
+        <a href="cases.html" data-i18n="navCases" aria-current="page">cases</a>
+        <a href="sobre.html" data-i18n="navAbout">sobre</a>
+        <a href="mentorias.html" data-i18n="navMentorias">mentorias</a>
+        <a href="#contact" data-i18n="navContact">contato</a>
+      </nav>
+
+      <div class="a11y-toolbar" role="group" id="a11y-toolbar" aria-label="Ferramentas de acessibilidade">
+        <button type="button" id="contrast-btn" class="a11y-btn" aria-pressed="false" aria-label="Ativar alto contraste" title="Alto contraste">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor" stroke="none"/></svg>
+        </button>
+        <button type="button" id="theme-switch" class="theme-switch" role="switch" aria-checked="false" aria-label="Modo claro" title="Modo claro">
+          <span class="track" aria-hidden="true">
+            <svg class="tw-moon" viewBox="0 0 24 24" focusable="false"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+            <svg class="tw-sun" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4.4"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"/></svg>
+            <span class="thumb"></span>
+          </span>
+        </button>
+        <button type="button" id="textsize-btn" class="a11y-btn" aria-pressed="false" aria-label="Aumentar o tamanho do texto" title="Tamanho do texto">
+          <span class="glyph" aria-hidden="true">A+</span>
+        </button>
+        <div class="narrate-group">
+          <button type="button" id="narrate-btn" class="a11y-btn" aria-pressed="false" aria-label="Ouvir o conteúdo da página" title="Ouvir página">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+          </button>
+          <button type="button" id="narrate-stop-btn" class="a11y-btn" hidden aria-label="Parar narração" title="Parar narração">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="6" width="12" height="12" rx="1.5"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="lang-switch" role="group" aria-label="Seletor de idioma">
+        <button type="button" class="lang-btn" data-lang="pt" aria-pressed="true" aria-label="Mudar para Português"><span aria-hidden="true">🇧🇷</span> PT</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" aria-label="Switch to English"><span aria-hidden="true">🇺🇸</span> EN</button>
+        <button type="button" class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Cambiar a Español"><span aria-hidden="true">🇪🇸</span> ES</button>
+      </div>
+
+      <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menu de navegação">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Navegação principal (mobile)">
+    <ul>
+      <li><a href="index.html" data-i18n="navImpact">home</a></li>
+      <li><a href="cases.html" data-i18n="navCases" aria-current="page">cases</a></li>
+      <li><a href="sobre.html" data-i18n="navAbout">sobre</a></li>
+      <li><a href="mentorias.html" data-i18n="navMentorias">mentorias</a></li>
+      <li><a href="#contact" data-i18n="navContact">contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="wrap" id="main-content" tabindex="-1">
+
+  <section class="vp-hero" aria-labelledby="vp-heading">
+    <a class="vp-back" href="cases.html" data-i18n="vpBack">← Todos os cases</a>
+    <div class="nh-meta"><span data-i18n="vpMeta">Android POS · Venda por voz · Protótipo navegável</span><span class="chip">Sicoob</span></div>
+    <h1 id="vp-heading" data-i18n="vpTitle">Venda por voz no SmartPOS</h1>
+    <p class="lede" data-i18n="vpLede">O lojista fala a forma de pagamento e o valor, e a maquininha monta a venda. O protótipo compara quatro jeitos de começar a falar e todos os estados que vêm depois.</p>
+  </section>
+</main>
+
+<section class="vp-stage" aria-labelledby="vp-try">
+  <div class="vp-stage-head">
+    <h2 id="vp-try" data-i18n="vpTryH">Experimente</h2>
+    <p data-i18n="vpTryP">Segure o botão na lateral do aparelho para falar. No botão Voice to Pay, troque o modo de acionamento e veja os estados de escuta, erro, nova tentativa e confirmação.</p>
+  </div>
+  <div class="vp-frame">
+    <iframe src="prototipos/voice-to-pay/index.html" title="Protótipo navegável da venda por voz" data-i18n-title="vpIframeTitle" loading="lazy" allow="autoplay"></iframe>
+  </div>
+  <p class="vp-open"><a href="prototipos/voice-to-pay/index.html" data-i18n="vpOpen">Abrir o protótipo em tela cheia →</a></p>
+</section>
+
+<div class="wrap">
+  <section class="vp-body" aria-label="Sobre o projeto">
+    <div class="vp-col">
+      <h2 data-i18n="vpProbH">O desafio</h2>
+      <p data-i18n="vpProbP">Na frente de caixa, o lojista digita valor, escolhe a forma de pagamento e o parcelamento, muitas vezes em pé e com a outra mão ocupada. A voz encurta esse caminho, mas só funciona se ficar claro quando o aparelho está ouvindo e o que fazer quando ele não entende.</p>
+    </div>
+    <div class="vp-col">
+      <h2 data-i18n="vpExpH">O que o protótipo testa</h2>
+      <ul class="vp-list">
+        <li data-i18n="vpExp1">Quatro modos de acionamento: só o botão físico, botão na tela mais botão físico, tela em duas etapas e tela em uma etapa.</li>
+        <li data-i18n="vpExp2">Escuta enquanto o botão está pressionado, com sinal sonoro ao começar e ao parar.</li>
+        <li data-i18n="vpExp3">Erro com orientação prática e uma nova tentativa a um toque.</li>
+        <li data-i18n="vpExp4">Confirmação antes de cobrar: a venda aparece montada e o lojista corrige o que estiver errado.</li>
+      </ul>
+    </div>
+    <div class="vp-col">
+      <h2 data-i18n="vpDecH">Decisões de design</h2>
+      <ul class="vp-list">
+        <li data-i18n="vpDec1">Segurar para falar, soltar para enviar. O gesto deixa explícito quando o aparelho está ouvindo.</li>
+        <li data-i18n="vpDec2">A borda da tela anima durante a escuta, para o lojista perceber mesmo sem olhar o centro.</li>
+        <li data-i18n="vpDec3">Exemplos de frases a um toque, no lugar de um tutorial que ninguém lê.</li>
+        <li data-i18n="vpDec4">Nada é cobrado direto da voz: sempre existe a tela de conferência.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="vp-a11y reveal" aria-labelledby="vp-a11y-h">
+    <div class="vp-a11y-intro">
+      <h2 id="vp-a11y-h" data-i18n="vpA11yH">Acessibilidade</h2>
+      <p data-i18n="vpA11yP">A voz não substitui o teclado: ela abre um segundo caminho para registrar a venda. Para muita gente, esse caminho é o que torna a maquininha usável de verdade.</p>
+    </div>
+    <ul class="vp-a11y-list">
+      <li data-i18n="vpA11y1">Mobilidade e coordenação: quem tem dificuldade para acertar teclas pequenas, tremor ou pouca força nas mãos consegue vender segurando um único botão e falando.</li>
+      <li data-i18n="vpA11y2">Baixa visão: o botão físico na lateral é encontrado pelo tato, sem precisar achar um alvo na tela.</li>
+      <li data-i18n="vpA11y3">Sinais em mais de um sentido: o aviso sonoro marca o início e o fim da escuta, e a borda animada mostra o mesmo estado para quem não ouve bem ou está em lugar barulhento.</li>
+      <li data-i18n="vpA11y4">Menos carga para ler e digitar: falar “débito, quarenta e três reais” ajuda quem tem dificuldade com leitura, números ou com a sequência de telas.</li>
+      <li data-i18n="vpA11y5">Limitações do momento: mãos ocupadas, luvas, sol na tela ou o cliente esperando no balcão.</li>
+    </ul>
+    <div class="vp-a11y-note">
+      <strong data-i18n="vpA11yNoteH">Cuidados que o protótipo já prevê</strong>
+      <p data-i18n="vpA11yNote">A tela de conferência evita cobrar errado quando a fala é mal interpretada. O erro explica o que fazer, a nova tentativa fica a um toque e o teclado continua disponível. Os próximos passos são testar com pessoas com deficiência e com diferentes sotaques e ritmos de fala.</p>
+    </div>
+  </section>
+</div>
+
+<div class="wrap">
+  <!-- FOOTER -->
+  <footer id="contact">
+    <div class="footer-top reveal">
+      <div class="footer-intro">
+        <figure class="footer-photo">
+          <img src="assets/shots/mateus.webp" alt="" data-i18n-alt="photoAlt" width="600" height="600" loading="lazy">
+        </figure>
+        <h2 data-i18n="footerHeading">Contato</h2>
+      </div>
+      <div class="footer-links mono">
+        <div class="contact-row">
+          <a href="mailto:cheremateus@gmail.com" aria-label="Enviar e-mail para cheremateus@gmail.com">cheremateus@gmail.com</a>
+          <button type="button" class="copy-btn" data-copy="cheremateus@gmail.com" aria-label="Copiar o e-mail cheremateus@gmail.com">copiar</button>
+        </div>
+        <a href="https://www.linkedin.com/in/mateuscherem/" target="_blank" rel="noopener" aria-label="Abrir perfil do LinkedIn (nova aba)">linkedin.com/in/mateuscherem</a>
+        <button type="button" class="resume-link mono" id="resume-btn" data-i18n="footerResume">baixar currículo</button>
+      </div>
+    </div>
+    <div class="footer-bottom mono">
+      <span data-i18n="footerCopyright">© 2026 Mateus Cherem</span>
+      <span data-i18n="footerLocation">São Paulo, Brasil</span>
+    </div>
+  </footer>
+</div>
+
+<div class="dl-overlay" id="dl-overlay">
+  <div class="dl" id="dl-dialog" role="dialog" aria-modal="true" aria-labelledby="dl-title">
+    <div class="dl-head">
+      <h2 id="dl-title" data-i18n="dlTitle">Baixar documentos</h2>
+      <button type="button" class="reader-close" id="dl-close" aria-label="Fechar" data-i18n-aria="dlClose">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="dl-body">
+      <section class="dl-group">
+        <h3 data-i18n="dlCv">Currículo</h3>
+        <div class="dl-row">
+          <span class="dl-lang mono" data-i18n="dlPt">Português</span>
+          <a class="dl-btn" href="assets/docs/mateus-cherem-cv-pt.pdf" download>PDF</a>
+          <a class="dl-btn" href="assets/docs/mateus-cherem-cv-pt.docx" download>Word</a>
+        </div>
+        <div class="dl-row">
+          <span class="dl-lang mono" data-i18n="dlEn">English</span>
+          <a class="dl-btn" href="assets/docs/mateus-cherem-cv-en.pdf" download>PDF</a>
+          <a class="dl-btn" href="assets/docs/mateus-cherem-cv-en.docx" download>Word</a>
+        </div>
+      </section>
+      <section class="dl-group">
+        <h3 data-i18n="dlLetter">Carta de apresentação</h3>
+        <div class="dl-row">
+          <span class="dl-lang mono" data-i18n="dlEn">English</span>
+          <a class="dl-btn" href="assets/docs/mateus-cherem-cover-letter-en.pdf" download>PDF</a>
+          <a class="dl-btn" href="assets/docs/mateus-cherem-cover-letter-en.docx" download>Word</a>
+        </div>
+        <div class="dl-row">
+          <span class="dl-lang mono" data-i18n="dlPt">Português</span>
+          <a class="dl-btn" href="assets/docs/mateus-cherem-carta-apresentacao-pt.pdf" download>PDF</a>
+          <a class="dl-btn" href="assets/docs/mateus-cherem-carta-apresentacao-pt.docx" download>Word</a>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+
+
+<script src="assets/app.js"></script>
+</body>
+</html>
