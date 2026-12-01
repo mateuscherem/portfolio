@@ -1317,6 +1317,9 @@ Object.assign(translations.es, {"tlFH": "Ger7 Sistemas (Grupo Gertec) · Product
 Object.assign(translations.pt, {"cfLabel": "Filtrar por plataforma", "cfAll": "Todos", "cfPos": "Maquininha", "cfMobile": "Celular", "cfWeb": "Web", "cfTotem": "Totem", "cfDs": "Design system", "cfStatus": "{n} projetos"});
 Object.assign(translations.en, {"cfLabel": "Filter by platform", "cfAll": "All", "cfPos": "POS terminal", "cfMobile": "Mobile", "cfWeb": "Web", "cfTotem": "Kiosk", "cfDs": "Design system", "cfStatus": "{n} projects"});
 Object.assign(translations.es, {"cfLabel": "Filtrar por plataforma", "cfAll": "Todos", "cfPos": "Terminal POS", "cfMobile": "Celular", "cfWeb": "Web", "cfTotem": "Tótem", "cfDs": "Design system", "cfStatus": "{n} proyectos"});
+Object.assign(translations.pt, {"g3Id": "01", "g4Id": "02", "g2Id": "03", "g1Id": "04", "s1Id": "05", "s2Id": "06", "g5Id": "07", "s3Id": "08"});
+Object.assign(translations.en, {"g3Id": "01", "g4Id": "02", "g2Id": "03", "g1Id": "04", "s1Id": "05", "s2Id": "06", "g5Id": "07", "s3Id": "08"});
+Object.assign(translations.es, {"g3Id": "01", "g4Id": "02", "g2Id": "03", "g1Id": "04", "s1Id": "05", "s2Id": "06", "g5Id": "07", "s3Id": "08"});
 const STORAGE_KEY   = "mc_portfolio_lang";
 const CONTRAST_KEY  = "mc_portfolio_contrast";
 const TEXTSIZE_KEY  = "mc_portfolio_textsize";
