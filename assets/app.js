@@ -1314,6 +1314,9 @@ Object.assign(translations.es, {"v3dAria": "El comerciante mantiene el botón la
 Object.assign(translations.pt, {"tlFH": "Ger7 Sistemas (Grupo Gertec) · Product Designer (freelancer)"});
 Object.assign(translations.en, {"tlFH": "Ger7 Sistemas (Gertec Group) · Product Designer (freelance)"});
 Object.assign(translations.es, {"tlFH": "Ger7 Sistemas (Grupo Gertec) · Product Designer (freelancer)"});
+Object.assign(translations.pt, {"cfLabel": "Filtrar por plataforma", "cfAll": "Todos", "cfPos": "Maquininha", "cfMobile": "Celular", "cfWeb": "Web", "cfTotem": "Totem", "cfDs": "Design system", "cfStatus": "{n} projetos"});
+Object.assign(translations.en, {"cfLabel": "Filter by platform", "cfAll": "All", "cfPos": "POS terminal", "cfMobile": "Mobile", "cfWeb": "Web", "cfTotem": "Kiosk", "cfDs": "Design system", "cfStatus": "{n} projects"});
+Object.assign(translations.es, {"cfLabel": "Filtrar por plataforma", "cfAll": "Todos", "cfPos": "Terminal POS", "cfMobile": "Celular", "cfWeb": "Web", "cfTotem": "Tótem", "cfDs": "Design system", "cfStatus": "{n} proyectos"});
 const STORAGE_KEY   = "mc_portfolio_lang";
 const CONTRAST_KEY  = "mc_portfolio_contrast";
 const TEXTSIZE_KEY  = "mc_portfolio_textsize";
@@ -2533,4 +2536,36 @@ window.addEventListener('beforeunload', () => {
     new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? start() : stop()), { threshold: 0.3 }).observe(vp);
   } else start();
   document.addEventListener("visibilitychange", () => { if(document.hidden) stop(); });
+})();
+
+/* ============ CASES: FILTRO POR PLATAFORMA ============ */
+(function(){
+  const bar = document.querySelector(".case-filter");
+  if(!bar) return;
+  const items = Array.from(document.querySelectorAll("[data-platform]"));
+  const status = document.getElementById("cf-status");
+  const btns = Array.from(bar.querySelectorAll("button[data-filter]"));
+  const apply = (f, push) => {
+    if(!btns.some(b => b.dataset.filter === f)) f = "all";
+    btns.forEach(b => b.setAttribute("aria-pressed", b.dataset.filter === f ? "true" : "false"));
+    let n = 0;
+    items.forEach(el => {
+      const show = f === "all" || el.dataset.platform === f;
+      el.hidden = !show;
+      if(show){ n++; el.classList.add("in","visible","is-visible","cf-in"); requestAnimationFrame(() => el.classList.remove("cf-in")); }
+    });
+    if(status){
+      const lang = document.documentElement.lang && document.documentElement.lang.slice(0,2);
+      const d = (typeof translations !== "undefined" && translations[lang]) || translations.pt;
+      status.textContent = (d.cfStatus || "{n}").replace("{n}", n);
+    }
+    if(push){
+      const u = new URL(location.href);
+      if(f === "all") u.searchParams.delete("plataforma"); else u.searchParams.set("plataforma", f);
+      history.replaceState(null, "", u);
+    }
+  };
+  bar.addEventListener("click", (e) => { const b = e.target.closest("button[data-filter]"); if(b) apply(b.dataset.filter, true); });
+  const q = new URLSearchParams(location.search).get("plataforma");
+  if(q) apply(q, false);
 })();

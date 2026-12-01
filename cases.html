@@ -124,7 +124,17 @@
       <p class="section-note" data-i18n="casesNote">Alguns projetos dos últimos anos, entre maquininha, celular, totem, plataforma B2B e design system. Os da Ger7 são soluções white-label; as marcas nas telas de exemplo são fictícias.</p>
     </div>
 
-    <a class="vp-teaser reveal" href="voice-to-pay.html">
+    <div class="case-filter" role="group" aria-label="Filtrar por plataforma" data-i18n-aria="cfLabel">
+      <button type="button" data-filter="all" aria-pressed="true"><span data-i18n="cfAll">Todos</span> <span class="cf-n">9</span></button>
+      <button type="button" data-filter="pos" aria-pressed="false"><span data-i18n="cfPos">Maquininha</span> <span class="cf-n">4</span></button>
+      <button type="button" data-filter="mobile" aria-pressed="false"><span data-i18n="cfMobile">Celular</span> <span class="cf-n">1</span></button>
+      <button type="button" data-filter="web" aria-pressed="false"><span data-i18n="cfWeb">Web</span> <span class="cf-n">2</span></button>
+      <button type="button" data-filter="totem" aria-pressed="false"><span data-i18n="cfTotem">Totem</span> <span class="cf-n">1</span></button>
+      <button type="button" data-filter="ds" aria-pressed="false"><span data-i18n="cfDs">Design system</span> <span class="cf-n">1</span></button>
+    </div>
+    <p class="sr-only" id="cf-status" aria-live="polite"></p>
+
+    <a class="vp-teaser reveal" href="voice-to-pay.html" data-platform="pos">
       <span class="vp-teaser-media"><img src="prototipos/voice-to-pay/assets/a7885.svg" alt="" width="120" height="120"></span>
       <span class="vp-teaser-body">
         <span class="nh-meta"><span data-i18n="vpTeaserTag">Novo · protótipo navegável</span><span class="chip">Sicoob</span></span>
@@ -133,7 +143,7 @@
         <span class="nh-link" data-i18n="vpTeaserLink">Abrir o case →</span>
       </span>
     </a>
-    <article class="case-item reveal" id="case-sicoob-logistica">
+    <article class="case-item reveal" id="case-sicoob-logistica" data-platform="web">
     <div class="case">
       <div class="case-meta">
         <span class="case-id mono" data-i18n="s2Id">SICOOB · 02</span>
@@ -189,7 +199,7 @@
       <figcaption data-i18n="s2Caption">Painel de Controle do planejamento, no Sisbr.</figcaption>
     </figure>
     </article>
-    <article class="case-item reveal" id="case-ger7-smartpos">
+    <article class="case-item reveal" id="case-ger7-smartpos" data-platform="pos">
     <div class="case">
       <div class="case-meta">
         <span class="case-id mono" data-i18n="g2Id">GER7 · 05</span>
@@ -247,7 +257,7 @@
       <figcaption data-i18n="g2Caption">Home do POS7 no terminal Sunmi P2.</figcaption>
     </figure>
     </article>
-    <article class="case-item reveal" id="case-ger7-ds">
+    <article class="case-item reveal" id="case-ger7-ds" data-platform="ds">
     <div class="case">
       <div class="case-meta">
         <span class="case-id mono" data-i18n="g5Id">GER7 · 04</span>
@@ -314,7 +324,7 @@
       <figcaption data-i18n="g5Caption">Quatro painéis do sistema. As cores foram amostradas das telas em produção. O laranja #ED7B22 tem 7,4:1 sobre preto.</figcaption>
     </figure>
     </article>
-    <article class="case-item reveal" id="case-ger7-tap2pay">
+    <article class="case-item reveal" id="case-ger7-tap2pay" data-platform="mobile">
     <div class="case">
       <div class="case-meta">
         <span class="case-id mono" data-i18n="g3Id">GER7 · 02</span>
@@ -377,7 +387,7 @@
       <figcaption data-i18n="g3Caption">Etapa de aproximação do Tap2Pay.</figcaption>
     </figure>
     </article>
-    <article class="case-item reveal" id="case-sicoob-ciclo">
+    <article class="case-item reveal" id="case-sicoob-ciclo" data-platform="web">
     <div class="case">
       <div class="case-meta">
         <span class="case-id mono" data-i18n="s3Id">SICOOB · 03</span>
@@ -428,7 +438,7 @@
       <figcaption data-i18n="s3Caption">Painel de Inatividade do Ciclo de Vida, no Sisbr.</figcaption>
     </figure>
     </article>
-    <article class="case-item reveal" id="case-sicoob-sipag">
+    <article class="case-item reveal" id="case-sicoob-sipag" data-platform="pos">
     <div class="case">
       <div class="case-meta">
         <span class="case-id mono" data-i18n="s1Id">SICOOB · 01</span>
@@ -481,7 +491,7 @@
       <figcaption data-i18n="s1Caption">Tela inicial do Sipag no terminal.</figcaption>
     </figure>
     </article>
-    <article class="case-item reveal" id="case-ger7-launcher">
+    <article class="case-item reveal" id="case-ger7-launcher" data-platform="pos">
     <div class="case">
       <div class="case-meta">
         <span class="case-id mono" data-i18n="g1Id">GER7 · 01</span>
@@ -550,7 +560,7 @@
       <figcaption data-i18n="g1Caption">Nove telas do launcher e da Ger7 Store. Clique para percorrer a galeria.</figcaption>
     </figure>
     </article>
-    <article class="case-item reveal" id="case-ger7-totem">
+    <article class="case-item reveal" id="case-ger7-totem" data-platform="totem">
     <div class="case">
       <div class="case-meta">
         <span class="case-id mono" data-i18n="g4Id">GER7 · 03</span>

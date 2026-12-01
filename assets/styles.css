@@ -1421,3 +1421,27 @@ footer#contact{
   #nh-strip .nh-vp-screen{ border-radius:26px; }
   #nh-strip .nh-vp-say{ top:-32px; } #nh-strip .nh-vp-ok{ bottom:-30px; }
 }
+
+/* ===== Cases: filtro por plataforma ===== */
+.case-filter{ display:flex; flex-wrap:wrap; gap:6px; padding:5px; margin:8px 0 28px; width:fit-content; max-width:100%; border-radius:26px;
+  background:rgba(127,127,127,.08); border:1px solid var(--hair); box-shadow:inset 0 1px 3px rgba(14,14,16,.08); }
+.case-filter button{ border:none; cursor:pointer; font:inherit; font-size:0.9375rem; font-weight:600; min-height:44px; padding:0 18px; border-radius:999px;
+  background:transparent; color:var(--text-dim); display:inline-flex; align-items:center; gap:8px; transition:background .25s ease, color .25s ease; }
+.case-filter button:hover{ color:var(--text); }
+.case-filter .cf-n{ font-size:.75rem; font-weight:600; min-width:20px; height:20px; padding:0 6px; border-radius:999px; display:inline-grid; place-items:center; background:rgba(127,127,127,.14); }
+.case-filter button[aria-pressed="true"]{ background:linear-gradient(180deg, #2C2D33 0%, #0E0E10 100%); color:#fff; box-shadow:inset 0 1px 0 rgba(255,255,255,.22), 0 6px 14px -6px rgba(14,14,16,.5); }
+.case-filter button[aria-pressed="true"] .cf-n{ background:rgba(255,255,255,.2); }
+:root:not(.light):not(.high-contrast) .case-filter button[aria-pressed="true"]{ background:#F2F0EA; color:#0E0E10; }
+:root:not(.light):not(.high-contrast) .case-filter button[aria-pressed="true"] .cf-n{ background:rgba(0,0,0,.1); }
+.high-contrast .case-filter button[aria-pressed="true"]{ background:#FFEA00; color:#000; }
+.case-filter button:focus-visible{ outline:2px solid var(--text); outline-offset:2px; }
+[data-platform][hidden]{ display:none !important; }
+[data-platform]{ transition:opacity .45s ease, transform .55s cubic-bezier(.16,1,.3,1); }
+[data-platform].cf-in{ opacity:0; transform:translateY(14px); transition:none; }
+@media (max-width:560px){
+  .case-filter{ flex-wrap:nowrap; overflow-x:auto; width:auto; margin-left:-4px; margin-right:-4px; scrollbar-width:none; }
+  .case-filter::-webkit-scrollbar{ display:none; }
+  .case-filter button{ flex:none; padding:0 14px; }
+}
+@media (prefers-reduced-motion: reduce){ [data-platform]{ transition:none; } }
+.sr-only{ position:absolute !important; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
