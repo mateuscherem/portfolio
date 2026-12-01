@@ -1308,6 +1308,12 @@ Object.assign(translations.es, {"kitTag": "Material de apoyo", "kitTitle": "Kit 
 Object.assign(translations.pt, {"vpClose": "× Sair da tela cheia"});
 Object.assign(translations.en, {"vpClose": "× Exit full screen"});
 Object.assign(translations.es, {"vpClose": "× Salir de pantalla completa"});
+Object.assign(translations.pt, {"v3dAria": "O lojista segura o botão lateral, fala a forma de pagamento e o valor, e a maquininha monta a venda.", "v3dSay": "“Crédito, cinquenta reais”", "v3dDone": "Venda montada", "v3dDoneSub": "Crédito · R$ 50,00"});
+Object.assign(translations.en, {"v3dAria": "The merchant holds the side button, says the payment method and amount, and the terminal sets up the sale.", "v3dSay": "“Credit, fifty reais”", "v3dDone": "Sale ready", "v3dDoneSub": "Credit · R$ 50.00"});
+Object.assign(translations.es, {"v3dAria": "El comerciante mantiene el botón lateral, dice la forma de pago y el importe, y el terminal arma la venta.", "v3dSay": "“Crédito, cincuenta reales”", "v3dDone": "Venta lista", "v3dDoneSub": "Crédito · R$ 50,00"});
+Object.assign(translations.pt, {"tlFH": "Ger7 Sistemas (Grupo Gertec) · Product Designer (freelancer)"});
+Object.assign(translations.en, {"tlFH": "Ger7 Sistemas (Gertec Group) · Product Designer (freelance)"});
+Object.assign(translations.es, {"tlFH": "Ger7 Sistemas (Grupo Gertec) · Product Designer (freelancer)"});
 const STORAGE_KEY   = "mc_portfolio_lang";
 const CONTRAST_KEY  = "mc_portfolio_contrast";
 const TEXTSIZE_KEY  = "mc_portfolio_textsize";
@@ -2445,4 +2451,42 @@ window.addEventListener('beforeunload', () => {
   closeBtn.addEventListener("click", () => setFull(false));
   document.addEventListener("keydown", (e) => { if(e.key === "Escape" && frame.classList.contains("is-full")) setFull(false); });
   document.addEventListener("fullscreenchange", () => { if(!document.fullscreenElement && frame.classList.contains("is-full")) setFull(false); });
+})();
+
+/* ============ VOICE TO PAY: MOCKUP 3D ANIMADO ============ */
+(function(){
+  const root = document.getElementById("v3d");
+  const dev = document.getElementById("v3d-device");
+  if(!root || !dev) return;
+  const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(reduce){ root.classList.add("is-in","is-done"); return; }
+  const steps = [["", 1400], ["is-press is-listen", 900], ["is-press is-listen is-say", 1900], ["is-done", 2600]];
+  let timer = null, idx = 0, running = false;
+  const clear = () => root.classList.remove("is-press","is-listen","is-say","is-done");
+  const tick = () => {
+    clear();
+    const [cls, ms] = steps[idx];
+    if(cls) cls.split(" ").forEach(c => root.classList.add(c));
+    idx = (idx + 1) % steps.length;
+    timer = setTimeout(tick, ms);
+  };
+  const start = () => { if(running) return; running = true; idx = 0; timer = setTimeout(tick, 900); };
+  const stop = () => { running = false; clearTimeout(timer); };
+  if("IntersectionObserver" in window){
+    new IntersectionObserver((es) => es.forEach(e => {
+      if(e.isIntersecting){ root.classList.add("is-in"); start(); } else { stop(); }
+    }), { threshold: 0.35 }).observe(root);
+  } else { root.classList.add("is-in"); start(); }
+  document.addEventListener("visibilitychange", () => { if(document.hidden) stop(); });
+  /* Inclinação acompanha o cursor (só em dispositivos com mouse) */
+  if(window.matchMedia("(hover: hover) and (pointer: fine)").matches){
+    let raf = 0;
+    root.addEventListener("pointermove", (e) => {
+      const r = root.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => { root.style.setProperty("--ry", (x * 22).toFixed(2) + "deg"); root.style.setProperty("--rx", (-y * 14).toFixed(2) + "deg"); });
+    });
+    root.addEventListener("pointerleave", () => { root.style.setProperty("--ry", "0deg"); root.style.setProperty("--rx", "0deg"); });
+  }
 })();
