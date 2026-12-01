@@ -1320,6 +1320,9 @@ Object.assign(translations.es, {"cfLabel": "Filtrar por plataforma", "cfAll": "T
 Object.assign(translations.pt, {"g3Id": "01", "g4Id": "02", "g2Id": "03", "g1Id": "04", "s1Id": "05", "s2Id": "06", "g5Id": "07", "s3Id": "08"});
 Object.assign(translations.en, {"g3Id": "01", "g4Id": "02", "g2Id": "03", "g1Id": "04", "s1Id": "05", "s2Id": "06", "g5Id": "07", "s3Id": "08"});
 Object.assign(translations.es, {"g3Id": "01", "g4Id": "02", "g2Id": "03", "g1Id": "04", "s1Id": "05", "s2Id": "06", "g5Id": "07", "s3Id": "08"});
+Object.assign(translations.pt, {"nhHowP1": "Comecei em branding, passei por novos negócios digitais na saúde e hoje lidero frentes de produto digital.", "principle2P": "Componentes, tokens e padrões bem resolvidos sustentam todas as telas. É onde a consistência (e a velocidade do time) realmente se ganha."});
+Object.assign(translations.en, {"nhHowP1": "I started in branding, moved through new digital businesses in healthcare and now lead digital product work.", "principle2P": "Well-built components, tokens and patterns hold up every screen. That's where consistency (and team speed) is actually won."});
+Object.assign(translations.es, {"nhHowP1": "Empecé en branding, pasé por nuevos negocios digitales en salud y hoy lidero frentes de producto digital.", "principle2P": "Componentes, tokens y patrones bien resueltos sostienen todas las pantallas. Ahí es donde realmente se gana consistencia, y velocidad de equipo."});
 const STORAGE_KEY   = "mc_portfolio_lang";
 const CONTRAST_KEY  = "mc_portfolio_contrast";
 const TEXTSIZE_KEY  = "mc_portfolio_textsize";
