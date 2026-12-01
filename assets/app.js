@@ -2513,3 +2513,24 @@ window.addEventListener('beforeunload', () => {
     strip.addEventListener("pointerleave", () => { strip.style.setProperty("--ry", "0deg"); strip.style.setProperty("--rx", "0deg"); });
   }
 })();
+
+/* ============ HOME: VOICE TO PAY EM LOOP NA FAIXA ============ */
+(function(){
+  const vp = document.getElementById("nh-vp");
+  if(!vp) return;
+  const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(reduce){ vp.classList.add("is-done"); return; }
+  const steps = [["", 1500], ["is-listen", 700], ["is-listen is-say", 1800], ["is-done", 2400]];
+  let i = 0, timer = null, on = false;
+  const tick = () => {
+    vp.classList.remove("is-listen","is-say","is-done");
+    const [c, ms] = steps[i]; if(c) c.split(" ").forEach(k => vp.classList.add(k));
+    i = (i + 1) % steps.length; timer = setTimeout(tick, ms);
+  };
+  const start = () => { if(on) return; on = true; i = 0; timer = setTimeout(tick, 1200); };
+  const stop = () => { on = false; clearTimeout(timer); };
+  if("IntersectionObserver" in window){
+    new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? start() : stop()), { threshold: 0.3 }).observe(vp);
+  } else start();
+  document.addEventListener("visibilitychange", () => { if(document.hidden) stop(); });
+})();
