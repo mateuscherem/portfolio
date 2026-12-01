@@ -2490,3 +2490,26 @@ window.addEventListener('beforeunload', () => {
     root.addEventListener("pointerleave", () => { root.style.setProperty("--ry", "0deg"); root.style.setProperty("--rx", "0deg"); });
   }
 })();
+
+/* ============ HOME: FAIXA DE TELAS EM 3D ============ */
+(function(){
+  const strip = document.getElementById("nh-strip");
+  if(!strip) return;
+  const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(reduce || !("IntersectionObserver" in window)) return;
+  strip.classList.add("is-pre");
+  const io = new IntersectionObserver((es) => es.forEach(e => {
+    if(e.isIntersecting){ requestAnimationFrame(() => strip.classList.remove("is-pre")); io.disconnect(); }
+  }), { threshold: 0.25 });
+  io.observe(strip);
+  if(window.matchMedia("(hover: hover) and (pointer: fine)").matches){
+    let raf = 0;
+    strip.addEventListener("pointermove", (e) => {
+      const r = strip.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => { strip.style.setProperty("--ry", (x * 10).toFixed(2) + "deg"); strip.style.setProperty("--rx", (-y * 8).toFixed(2) + "deg"); });
+    });
+    strip.addEventListener("pointerleave", () => { strip.style.setProperty("--ry", "0deg"); strip.style.setProperty("--rx", "0deg"); });
+  }
+})();
