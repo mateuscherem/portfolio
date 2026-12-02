@@ -1481,3 +1481,4 @@ footer#contact{
 .high-contrast .settings-panel{ background:#000; border:2px solid #fff; -webkit-backdrop-filter:none; backdrop-filter:none; box-shadow:none; }
 .sp-row{ border-top-color:rgba(0,0,0,.07); }
 :root:not(.light):not(.high-contrast) .sp-row{ border-top-color:rgba(255,255,255,.1); }
+@media (min-width:561px){ .settings-panel{ width:296px; } }
