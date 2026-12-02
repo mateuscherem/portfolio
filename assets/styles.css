@@ -1482,3 +1482,9 @@ footer#contact{
 .sp-row{ border-top-color:rgba(0,0,0,.07); }
 :root:not(.light):not(.high-contrast) .sp-row{ border-top-color:rgba(255,255,255,.1); }
 @media (min-width:561px){ .settings-panel{ width:296px; } }
+/* Painel da engrenagem: mesma distância do cabeçalho que o menu (8px abaixo da pílula) */
+.statusbar-inner{ position:relative; }
+.settings{ position:static; }
+.settings-panel{ top:calc(100% + 8px); right:0; }
+@media (max-width:560px){ .settings-panel{ position:absolute; top:calc(100% + 8px); left:0; right:0; width:auto; } }
+@media (max-width:560px){ .settings-panel{ top:calc(100% + 9px); } }
