@@ -2575,3 +2575,17 @@ window.addEventListener('beforeunload', () => {
   const q = new URLSearchParams(location.search).get("plataforma");
   if(q) apply(q, false);
 })();
+
+/* ============ MENU E ENGRENAGEM: SÓ UM ABERTO POR VEZ ============ */
+(function(){
+  const sBtn = document.getElementById("settings-btn");
+  const sPanel = document.getElementById("settings-panel");
+  if(sBtn && typeof setMenu === "function"){
+    sBtn.addEventListener("click", () => { if(sPanel && !sPanel.hidden && menuOpen) setMenu(false); });
+  }
+  if(menuBtn && sPanel){
+    menuBtn.addEventListener("click", () => {
+      if(menuOpen && !sPanel.hidden){ sPanel.hidden = true; sBtn.setAttribute("aria-expanded", "false"); }
+    });
+  }
+})();
