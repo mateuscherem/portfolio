@@ -2562,10 +2562,10 @@ window.addEventListener('beforeunload', () => {
   }
 
   const targets = [
-    [".statusbar-inner", { bezel: 20, strength: 1.9, blur: .4, sat: 1.8 }],
-    [".mobile-nav",      { bezel: 24, strength: 1.7, blur: 2.5, sat: 1.8 }],
-    [".settings-panel",  { bezel: 24, strength: 1.7, blur: 2.5, sat: 1.8 }],
-    [".btn-ghost",       { bezel: 16, strength: 1.9, blur: .3, sat: 1.7 }]
+    [".statusbar-inner", { bezel: 18, strength: 1.5, blur: 2.5, sat: 1.7 }],
+    [".mobile-nav",      { bezel: 22, strength: 1.4, blur: 7,   sat: 1.7 }],
+    [".settings-panel",  { bezel: 22, strength: 1.4, blur: 7,   sat: 1.7 }],
+    [".btn-ghost",       { bezel: 14, strength: 1.5, blur: 2,   sat: 1.6 }]
   ];
   targets.forEach(([sel, opt]) => document.querySelectorAll(sel).forEach((el) => build(el, opt)));
   root.classList.add("lg-on");
