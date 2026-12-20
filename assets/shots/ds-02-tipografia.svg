@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" width="1200" height="860"><rect width="1200" height="860" fill="#0C0C0C"/>
+<text x="56" y="64" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#ED7B22" letter-spacing="2">GER7 DESIGN SYSTEM · 02</text>
+<text x="56" y="106" font-family="Inter, Helvetica, Arial, sans-serif" font-size="34" font-weight="600" fill="#F1F1F1">Tipografia</text>
+<text x="56" y="136" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#9A9A9A">Uma escala curta o bastante para ser decorada pelo time.</text>
+<line x1="56" y1="164" x2="1144" y2="164" stroke="#303030" stroke-width="1"/><text x="56" y="216" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#6E6E6E">Display</text>
+<text x="180" y="216" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#9A9A9A">32 / 40 · 600</text>
+<text x="400" y="218" font-family="Inter, Helvetica, Arial, sans-serif" font-size="32" font-weight="600" fill="#F1F1F1">Pagamento</text>
+<line x1="56" y1="242" x2="1144" y2="242" stroke="#303030" stroke-width="1"/><text x="56" y="290" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#6E6E6E">Título</text>
+<text x="180" y="290" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#9A9A9A">22 / 30 · 600</text>
+<text x="400" y="292" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#F1F1F1">Nova venda</text>
+<line x1="56" y1="316" x2="1144" y2="316" stroke="#303030" stroke-width="1"/><text x="56" y="364" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#6E6E6E">Subtítulo</text>
+<text x="180" y="364" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#9A9A9A">17 / 24 · 500</text>
+<text x="400" y="366" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#F1F1F1">NFe Manager Pro</text>
+<line x1="56" y1="390" x2="1144" y2="390" stroke="#303030" stroke-width="1"/><text x="56" y="438" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#6E6E6E">Corpo</text>
+<text x="180" y="438" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#9A9A9A">15 / 22 · 400</text>
+<text x="400" y="440" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#F1F1F1">Insira o cartão ou clique na opção desejada</text>
+<line x1="56" y1="464" x2="1144" y2="464" stroke="#303030" stroke-width="1"/><text x="56" y="512" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#6E6E6E">Rótulo</text>
+<text x="180" y="512" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#9A9A9A">13 / 18 · 500</text>
+<text x="400" y="514" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F1F1F1">Reimpressão</text>
+<line x1="56" y1="538" x2="1144" y2="538" stroke="#303030" stroke-width="1"/><text x="56" y="586" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#6E6E6E">Micro</text>
+<text x="180" y="586" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#9A9A9A">11 / 16 · 400 · +2%</text>
+<text x="400" y="588" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#F1F1F1">50K+ · 45 MB</text>
+<line x1="56" y1="612" x2="1144" y2="612" stroke="#303030" stroke-width="1"/><rect x="56" y="672" width="530" height="140" rx="8" fill="#181818" stroke="#303030"/>
+<text x="84" y="706" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#6E6E6E" letter-spacing="1.4">ALVO DE LEITURA</text>
+<text x="84" y="742" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#F1F1F1">Corpo nunca abaixo de 15px.</text>
+<text x="84" y="772" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#9A9A9A">O terminal é usado em pé, com pouca luz e</text>
+<text x="84" y="792" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#9A9A9A">a mão ocupada. Tamanho é acessibilidade.</text>
+<rect x="614" y="672" width="530" height="140" rx="8" fill="#181818" stroke="#303030"/>
+<text x="642" y="706" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#6E6E6E" letter-spacing="1.4">ALVO DE TOQUE</text>
+<text x="642" y="742" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#F1F1F1">Mínimo de 48 × 48 px.</text>
+<text x="642" y="772" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#9A9A9A">Vale para a área tocável, não para o desenho</text>
+<text x="642" y="792" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#9A9A9A">do ícone — que pode ser menor.</text></svg>

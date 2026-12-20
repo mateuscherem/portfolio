@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" width="1200" height="860"><rect width="1200" height="860" fill="#0C0C0C"/>
+<text x="56" y="64" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#ED7B22" letter-spacing="2">GER7 DESIGN SYSTEM · 01</text>
+<text x="56" y="106" font-family="Inter, Helvetica, Arial, sans-serif" font-size="34" font-weight="600" fill="#F1F1F1">Cor</text>
+<text x="56" y="136" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#9A9A9A">Escala neutra e cor de marca extraídas do produto em produção.</text>
+<line x1="56" y1="164" x2="1144" y2="164" stroke="#303030" stroke-width="1"/><text x="56" y="212" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#6E6E6E" letter-spacing="1.4">NEUTROS</text><rect x="56" y="230" width="120" height="120" rx="8" fill="#000000" stroke="#303030" stroke-width="1"/>
+<text x="56" y="374" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#F1F1F1">#000000</text>
+<text x="56" y="392" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#6E6E6E">Fundo base</text><rect x="192" y="230" width="120" height="120" rx="8" fill="#0C0C0C" stroke="#303030" stroke-width="1"/>
+<text x="192" y="374" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#F1F1F1">#0C0C0C</text>
+<text x="192" y="392" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#6E6E6E">Fundo elevado</text><rect x="328" y="230" width="120" height="120" rx="8" fill="#181818" stroke="#303030" stroke-width="1"/>
+<text x="328" y="374" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#F1F1F1">#181818</text>
+<text x="328" y="392" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#6E6E6E">Superfície</text><rect x="464" y="230" width="120" height="120" rx="8" fill="#242424" stroke="#303030" stroke-width="1"/>
+<text x="464" y="374" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#F1F1F1">#242424</text>
+<text x="464" y="392" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#6E6E6E">Superfície 2</text><rect x="600" y="230" width="120" height="120" rx="8" fill="#303030" stroke="#303030" stroke-width="1"/>
+<text x="600" y="374" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#F1F1F1">#303030</text>
+<text x="600" y="392" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#6E6E6E">Borda</text><rect x="736" y="230" width="120" height="120" rx="8" fill="#6E6E6E" stroke="#303030" stroke-width="1"/>
+<text x="736" y="374" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#F1F1F1">#6E6E6E</text>
+<text x="736" y="392" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#6E6E6E">Texto terciário</text><rect x="872" y="230" width="120" height="120" rx="8" fill="#9A9A9A" stroke="#303030" stroke-width="1"/>
+<text x="872" y="374" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#F1F1F1">#9A9A9A</text>
+<text x="872" y="392" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#6E6E6E">Texto secundário</text><rect x="1008" y="230" width="120" height="120" rx="8" fill="#F1F1F1" stroke="#303030" stroke-width="1"/>
+<text x="1008" y="374" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#F1F1F1">#F1F1F1</text>
+<text x="1008" y="392" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#6E6E6E">Texto primário</text><text x="56" y="452" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#6E6E6E" letter-spacing="1.4">MARCA</text><rect x="56" y="470" width="120" height="120" rx="8" fill="#F9A05C" stroke="#303030" stroke-width="1"/>
+<text x="56" y="614" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#F1F1F1">#F9A05C</text>
+<text x="56" y="632" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#6E6E6E">Hover / claro</text><rect x="192" y="470" width="120" height="120" rx="8" fill="#ED7B22" stroke="#303030" stroke-width="1"/>
+<text x="192" y="614" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#F1F1F1">#ED7B22</text>
+<text x="192" y="632" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#6E6E6E">Marca · base</text><rect x="328" y="470" width="120" height="120" rx="8" fill="#C4611A" stroke="#303030" stroke-width="1"/>
+<text x="328" y="614" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#F1F1F1">#C4611A</text>
+<text x="328" y="632" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#6E6E6E">Pressionado</text><rect x="464" y="470" width="120" height="120" rx="8" fill="#3A2410" stroke="#303030" stroke-width="1"/>
+<text x="464" y="614" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#F1F1F1">#3A2410</text>
+<text x="464" y="632" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#6E6E6E">Superfície sutil</text><rect x="620" y="452" width="524" height="182" rx="8" fill="#181818" stroke="#303030"/>
+<text x="648" y="486" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#6E6E6E" letter-spacing="1.4">CONTRASTE VERIFICADO</text>
+<text x="648" y="522" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#F1F1F1">#ED7B22 sobre #000000</text>
+<text x="1050" y="522" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="15" fill="#ED7B22" text-anchor="end">7,4:1</text>
+<text x="1064" y="522" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" fill="#6E6E6E">AAA</text>
+<text x="648" y="556" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#F1F1F1">#ED7B22 sobre #242424</text>
+<text x="1050" y="556" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="15" fill="#ED7B22" text-anchor="end">5,5:1</text>
+<text x="1064" y="556" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" fill="#6E6E6E">AA</text>
+<text x="648" y="590" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#F1F1F1">#0A0A0A sobre #ED7B22</text>
+<text x="1050" y="590" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="15" fill="#ED7B22" text-anchor="end">7,0:1</text>
+<text x="1064" y="590" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" fill="#6E6E6E">AAA</text><text x="56" y="700" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#6E6E6E" letter-spacing="1.4">REGRA</text>
+<text x="56" y="734" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#F1F1F1">O laranja marca ação, nunca decoração.</text>
+<text x="56" y="762" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#9A9A9A">Um único elemento laranja por tela indica o que o operador deve tocar em seguida.</text>
+<text x="56" y="786" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#9A9A9A">Estado, categoria e hierarquia se resolvem na escala neutra.</text></svg>

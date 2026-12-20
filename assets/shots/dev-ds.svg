@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1350" width="700" height="1350">
+<title>Cartão do Ger7 Design System com a paleta, a escala tipográfica e um componente</title>
+<rect width="700" height="1350" rx="18" fill="#0C0C0C" stroke="#303030" stroke-width="2"/>
+<text x="48" y="76" font-family="'JetBrains Mono', Menlo, monospace" font-size="15" fill="#ED7B22" letter-spacing="2.4">GER7 DESIGN SYSTEM</text>
+<line x1="48" y1="104" x2="652" y2="104" stroke="#303030" stroke-width="1"/>
+<text x="48" y="152" font-family="'JetBrains Mono', Menlo, monospace" font-size="13" fill="#6E6E6E" letter-spacing="1.6">COR</text><rect x="48" y="172" width="88" height="88" rx="8" fill="#000000" stroke="#303030"/><rect x="150" y="172" width="88" height="88" rx="8" fill="#181818" stroke="#303030"/><rect x="252" y="172" width="88" height="88" rx="8" fill="#242424" stroke="#303030"/><rect x="354" y="172" width="88" height="88" rx="8" fill="#303030" stroke="#303030"/><rect x="456" y="172" width="88" height="88" rx="8" fill="#9A9A9A" stroke="#303030"/><rect x="558" y="172" width="88" height="88" rx="8" fill="#F1F1F1" stroke="#303030"/><rect x="48" y="284" width="190" height="88" rx="8" fill="#ED7B22"/>
+<text x="143" y="336" text-anchor="middle" font-family="'JetBrains Mono', Menlo, monospace" font-size="17" fill="#0A0A0A">#ED7B22</text>
+<text x="262" y="322" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#F1F1F1">7,4:1 sobre preto</text>
+<text x="262" y="348" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#9A9A9A">contraste verificado · AAA</text>
+<text x="48" y="440" font-family="'JetBrains Mono', Menlo, monospace" font-size="13" fill="#6E6E6E" letter-spacing="1.6">TIPOGRAFIA</text>
+<text x="48" y="500" font-family="Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="600" fill="#F1F1F1">Pagamento</text>
+<text x="48" y="546" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="500" fill="#F1F1F1">Nova venda</text>
+<text x="48" y="586" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#9A9A9A">Insira o cartão ou escolha uma opção</text>
+<line x1="48" y1="628" x2="652" y2="628" stroke="#303030"/>
+<text x="48" y="682" font-family="'JetBrains Mono', Menlo, monospace" font-size="13" fill="#6E6E6E" letter-spacing="1.6">COMPONENTE</text>
+<rect x="48" y="708" width="604" height="150" rx="12" fill="#181818" stroke="#303030"/>
+<rect x="80" y="740" width="86" height="86" rx="18" fill="#242424" stroke="#303030"/>
+<text x="196" y="778" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#F1F1F1">NFe Manager Pro</text>
+<text x="196" y="810" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#9A9A9A">Ger7 Fiscal Solutions · 45 MB</text>
+<rect x="510" y="754" width="110" height="58" rx="9" fill="#ED7B22"/>
+<text x="565" y="791" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0A0A0A">obter</text>
+<text x="48" y="936" font-family="'JetBrains Mono', Menlo, monospace" font-size="13" fill="#6E6E6E" letter-spacing="1.6">ESPAÇAMENTO · BASE 4</text><rect x="48" y="962" width="9.6" height="42" rx="3" fill="#ED7B22" opacity="0.85"/><text x="48" y="1032" font-family="'JetBrains Mono', Menlo, monospace" font-size="15" fill="#F1F1F1">4</text><rect x="150" y="962" width="19.2" height="42" rx="3" fill="#ED7B22" opacity="0.85"/><text x="150" y="1032" font-family="'JetBrains Mono', Menlo, monospace" font-size="15" fill="#F1F1F1">8</text><rect x="252" y="962" width="28.799999999999997" height="42" rx="3" fill="#ED7B22" opacity="0.85"/><text x="252" y="1032" font-family="'JetBrains Mono', Menlo, monospace" font-size="15" fill="#F1F1F1">12</text><rect x="354" y="962" width="38.4" height="42" rx="3" fill="#ED7B22" opacity="0.85"/><text x="354" y="1032" font-family="'JetBrains Mono', Menlo, monospace" font-size="15" fill="#F1F1F1">16</text><rect x="456" y="962" width="57.599999999999994" height="42" rx="3" fill="#ED7B22" opacity="0.85"/><text x="456" y="1032" font-family="'JetBrains Mono', Menlo, monospace" font-size="15" fill="#F1F1F1">24</text><rect x="558" y="962" width="76.8" height="42" rx="3" fill="#ED7B22" opacity="0.85"/><text x="558" y="1032" font-family="'JetBrains Mono', Menlo, monospace" font-size="15" fill="#F1F1F1">32</text><line x1="48" y1="1080" x2="652" y2="1080" stroke="#303030"/>
+<text x="48" y="1136" font-family="Inter, Helvetica, Arial, sans-serif" font-size="21" fill="#F1F1F1">O laranja marca ação.</text>
+<text x="48" y="1172" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#9A9A9A">Um por tela, sempre no que vem a seguir.</text>
+<text x="48" y="1236" font-family="Inter, Helvetica, Arial, sans-serif" font-size="21" fill="#F1F1F1">Ícone nunca sozinho.</text>
+<text x="48" y="1272" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#9A9A9A">Toda ação carrega rótulo em texto.</text>
+</svg>
