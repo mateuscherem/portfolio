@@ -1330,18 +1330,18 @@ footer#contact{
 .sr-only{ position:absolute !important; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
 
 :root{
-  --lg-tint:rgba(255,255,255,.55); --lg-tint-strong:rgba(255,255,255,.7);
+  --lg-tint:rgba(255,255,255,.2); --lg-tint-strong:rgba(255,255,255,.5);
   --lg-rim:rgba(255,255,255,.95); --lg-rim-low:rgba(255,255,255,.55); --lg-edge:rgba(14,14,16,.08);
   --lg-glow:rgba(255,255,255,.55);
   --lg-drop:0 14px 34px -16px rgba(14,14,16,.32), 0 2px 6px -3px rgba(14,14,16,.12);
-  --lg-blur:blur(14px) saturate(1.8) brightness(1.04);
+  --lg-blur:blur(3px) saturate(1.8) brightness(1.06);
 }
 :root:not(.light){
-  --lg-tint:rgba(30,31,35,.55); --lg-tint-strong:rgba(30,31,35,.74);
+  --lg-tint:rgba(30,31,35,.28); --lg-tint-strong:rgba(30,31,35,.56);
   --lg-rim:rgba(255,255,255,.34); --lg-rim-low:rgba(255,255,255,.1); --lg-edge:rgba(0,0,0,.4);
   --lg-glow:rgba(255,255,255,.08);
   --lg-drop:0 16px 40px -16px rgba(0,0,0,.7), 0 2px 6px -3px rgba(0,0,0,.4);
-  --lg-blur:blur(14px) saturate(1.6) brightness(.96);
+  --lg-blur:blur(3px) saturate(1.6) brightness(.9);
 }
 
 .statusbar-inner, .mobile-nav, .btn-ghost{ position:relative; isolation:isolate; }
@@ -1354,6 +1354,9 @@ footer#contact{
 .btn-ghost{ background:var(--lg-tint); border:0; box-shadow:var(--lg-drop);
   -webkit-backdrop-filter:var(--lg-blur); backdrop-filter:var(--lg-blur); }
 .btn-ghost:hover{ background:var(--lg-tint-strong); }
+.statusbar-inner a, .statusbar-inner .status-text, .btn-ghost{ text-shadow:0 0 8px rgba(255,255,255,.9), 0 0 2px rgba(255,255,255,.6); }
+:root:not(.light) .statusbar-inner a, :root:not(.light) .statusbar-inner .status-text, :root:not(.light) .btn-ghost{ text-shadow:0 0 8px rgba(0,0,0,.8), 0 0 2px rgba(0,0,0,.5); }
+.high-contrast .statusbar-inner a, .high-contrast .statusbar-inner .status-text, .high-contrast .btn-ghost{ text-shadow:none; }
 
 .statusbar-inner::after, .mobile-nav::after, .settings-panel::after, .btn-ghost::after{
   content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none; z-index:1;
